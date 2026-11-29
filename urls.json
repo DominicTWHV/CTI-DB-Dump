@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4064,
+    "num_of_entries": 4068,
     "links": [
         {
             "id": 3653,
@@ -7051,6 +7051,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-27 18:34:23"
+        },
+        {
+            "id": 4386,
+            "url": "https://youtu.be/n8_NhQvsfMY",
+            "url_hash": "28f243adebeb4007b0fdba7f9eab0cd57c4cc9d2cb131b7f5c4d881037a60128",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-28 20:00:45"
         },
         {
             "id": 1617,
@@ -20539,6 +20550,17 @@
             "last_update": "2026-08-28 15:35:59"
         },
         {
+            "id": 4384,
+            "url": "https://www.alldatasheet.com/datasheet-pdf/view/836977/TI1/LM1894.html",
+            "url_hash": "781f6364ad50973b10265af2c4e0f2b224d8b7a37c3ad69ed87854d76f53f566",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://www.alldatasheet.com/datasheet-pdf/view/836977/TI1/LM1894.html",
+            "last_update": "2026-11-28 19:04:21"
+        },
+        {
             "id": 3666,
             "url": "https://www.oginstagram.com/reel/DcvW4-xIYbC/?igsi=MTF6N2lqZzcyYjJiMg==",
             "url_hash": "782267e6809a2bbdc3e745b645aad8d78f646b0a7f230cb98c5bd85d842fe718",
@@ -23465,6 +23487,17 @@
             "last_update": "2026-07-31 22:27:17"
         },
         {
+            "id": 4387,
+            "url": "https://x.com/NTDEV_/status/2126791169351020759",
+            "url_hash": "89001b5bd0d15acece8952fda3e2b71ae2c0ff7d772dd1df030a87eedc5ebaa3",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-28 22:39:45"
+        },
+        {
             "id": 3189,
             "url": "https://www.eevblog.com/forum/beginners/safe-voltage-input-into-cell-phone-mic/",
             "url_hash": "8939f1ef01d91ab409b8f972865c30ba37d6a9a8deb5de9d1a218726634f2cf8",
@@ -24290,6 +24323,17 @@
             "last_update": "2025-11-25 01:05:41"
         },
         {
+            "id": 4385,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1576313187543031898/image.png?ex=6b0c778e&is=6b0b260e&hm=0bae7d2d073e33e029dbf90aa98b5393cadb07b8469ca4ce6b70da5b324c390b&",
+            "url_hash": "8da0330c0283ca8aaab2451e4ff281a3bf5a058197e31461f5fb432bca2a289c",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-28 19:05:51"
+        },
+        {
             "id": 1660,
             "url": "https://www.aliexpress.us/item/3256805782256503.html",
             "url_hash": "8dc08babb7da5293b2d6e3e21b30b502115f0fa891b08bdd4c698fe1a15b360a",
@@ -25096,12 +25140,12 @@
             "id": 3211,
             "url": "https://klipy.com/gifs/jeremy-clarkson-clarkson",
             "url_hash": "92a6287c03eee4939f3bb7c4608bebebc9655780c60296d105762e2ea69c9088",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/jeremy-clarkson-clarkson",
-            "last_update": "2026-07-16 17:13:55"
+            "last_update": "2026-11-28 15:55:20"
         },
         {
             "id": 590,

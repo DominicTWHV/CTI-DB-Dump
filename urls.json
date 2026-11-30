@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4068,
+    "num_of_entries": 4080,
     "links": [
         {
             "id": 3653,
@@ -3071,6 +3071,17 @@
             "last_update": "2026-03-19 21:58:14"
         },
         {
+            "id": 4399,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1576764315271176233/ScreenRecording_06-07-2026_09-53-27_1.mov?ex=6b0e1bb3&is=6b0cca33&hm=a2ca9741786afdc79cd85851eef7501ce42a2a563283fa7edaedaed39bb5c6f4&",
+            "url_hash": "1168ad2046f8cb70961a4dc2f6ad931b49942e3360bd4365859052bc17adea4e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 00:58:28"
+        },
+        {
             "id": 95,
             "url": "https://tenor.com/view/rick-gumball-skip-to-the-end-gif-15453179",
             "url_hash": "116b71871cccb95f0ea7805ac01cf473a2e88a83352359813a061849ba70a958",
@@ -4138,6 +4149,17 @@
             "last_update": "2026-01-10 12:42:35"
         },
         {
+            "id": 4396,
+            "url": "https://cdn.discordapp.com/attachments/1265317491131813951/1576586926419353652/RionBackroomCrying.gif",
+            "url_hash": "17ba7eb7f5dbce178054f0378a4b28094901b41dee8979b8f9c3ca37ff3703d0",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 00:47:17"
+        },
+        {
             "id": 1693,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1465720736206557267/ScreenRecording_01-15-2026_14-32-36_1.mov?ex=697a224f&is=6978d0cf&hm=9d351ffb45e3fd5776e9bb16b1132e4edf2c2a15364090f28d1bc2e816fd93fa&",
             "url_hash": "17ca29907cf7272c679eb0487e4d3fd9947a4877cc965553ceb29b7bb2be4f4f",
@@ -4158,6 +4180,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-06-01 21:08:34"
+        },
+        {
+            "id": 4392,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1576758647437009119/petal_20261130_033359.mp4?ex=6b0e166c&is=6b0cc4ec&hm=10cd6b8b7b173c0490ea60fce33139afae19e746b060f4bde0cb0107668c1511&",
+            "url_hash": "1826749108f78c7fada7dada0569c7968a7b80c818dd71dcf89981e19e0a30aa",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 00:35:57"
         },
         {
             "id": 1835,
@@ -13103,6 +13136,17 @@
             "last_update": "2026-09-16 21:23:45"
         },
         {
+            "id": 4397,
+            "url": "https://klipy.com/gifs/magnets-yeah-bitch",
+            "url_hash": "49fa104d6b76b8a0da827fc8302303d02fab7ed19d7a99ecab3c7997c3c2e90a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/magnets-yeah-bitch",
+            "last_update": "2026-11-30 00:51:58"
+        },
+        {
             "id": 50,
             "url": "https://www.youtube.com/watch?v=Uw605nfvN0E",
             "url_hash": "4a0fbac7207ea9539c0380cf08064ff55ecc76e1850b484ec099f9e79b1b4afb",
@@ -15092,6 +15136,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-11 11:57:45"
+        },
+        {
+            "id": 4395,
+            "url": "https://klipy.com/gifs/tesla-and-einstein-luma-ai",
+            "url_hash": "5602418e45f85d60a079a1a4d62cc90b12638b97c649744bfa0afcc0ad12c489",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/tesla-and-einstein-luma-ai",
+            "last_update": "2026-11-30 00:46:09"
         },
         {
             "id": 1147,
@@ -18042,6 +18097,17 @@
             "last_update": "2025-10-08 20:00:35"
         },
         {
+            "id": 4398,
+            "url": "https://www.youtube.com/watch?v=WtvfnRPapb0",
+            "url_hash": "68ce1482f9b2299d6085208801e2bb6cc6646cedebbe5103d7dd01fd2c0e1c38",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 00:55:40"
+        },
+        {
             "id": 2073,
             "url": "https://www.youtube.com/shorts/E-gU8aPgrsA",
             "url_hash": "691a22a7de882b88245a2a9961cd2be22b8984c63d3a8e2e9876dce75fa03378",
@@ -18183,6 +18249,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-17 22:10:11"
+        },
+        {
+            "id": 4393,
+            "url": "https://cdn.discordapp.com/attachments/1265317491131813951/1574087392409690202/RionWalkingAwayReverse.gif",
+            "url_hash": "69c41787cd2c4a8af79ea2df4e8dde57cc21c5de6818b6b629c92bcd8bc50334",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 00:43:48"
         },
         {
             "id": 1138,
@@ -29515,6 +29592,17 @@
             "last_update": "2026-03-16 13:57:29"
         },
         {
+            "id": 4391,
+            "url": "https://anasmalas.com/7999/",
+            "url_hash": "ab146a32b96cac0e90679f0e5cffecd0d3463c05ce2079c2a934fcff424f0ffd",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://anasmalas.com/7999/",
+            "last_update": "2026-11-29 22:40:44"
+        },
+        {
             "id": 2518,
             "url": "https://tenor.com/view/the-door-is-open-you-may-leave-gif-15357849",
             "url_hash": "ab27c8ad5861ee7dae1e74964af39c632af989ba57311e6868368fab20962ae0",
@@ -30382,6 +30470,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-02-06 20:30:25"
+        },
+        {
+            "id": 4394,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1576760744605913199/ScreenRecording_08-23-2026_15-47-20_1.mov?ex=6b0e1860&is=6b0cc6e0&hm=f6933fef6b65fdc1156ecfdd6b7e94ba3090c638407df9269542afb707a121e7&",
+            "url_hash": "af827e26a27558437dcfe68f284a208100bda035805580dc37bf8c8fc0c8adff",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 00:44:16"
         },
         {
             "id": 1136,
@@ -33000,6 +33099,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-11-13 14:22:53"
+        },
+        {
+            "id": 4388,
+            "url": "https://fixupx.com/GiveMeBanHammer/status/2126643654215520557",
+            "url_hash": "beeb83453171c4eb08b6445e768d02120e7d44624ce16cd616e8df3c0614b756",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-29 02:19:59"
         },
         {
             "id": 3267,
@@ -37567,6 +37677,17 @@
             "last_update": "2026-05-23 02:22:17"
         },
         {
+            "id": 4389,
+            "url": "https://klipy.com/gifs/failure-8",
+            "url_hash": "d74638cfcd136b34ec5e70d98f56efd11693d50109660d8924fa4391bf60f550",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/failure-8",
+            "last_update": "2026-11-29 15:31:09"
+        },
+        {
             "id": 3848,
             "url": "https://klipy.com/gifs/fentcord-true",
             "url_hash": "d74782fcdf319cbaa2bed0eb37709bdf5cf1194f4dad58ab4210c86cbc6b6ee8",
@@ -38687,6 +38808,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-01-02 22:45:26"
+        },
+        {
+            "id": 4390,
+            "url": "https://de.farnell.com/",
+            "url_hash": "dd7b8ef98de49cbbd65068706d419dfd43034f321e8d45d3c77a2cd6c8e38bb1",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-29 19:39:14"
         },
         {
             "id": 3336,

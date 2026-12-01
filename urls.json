@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4080,
+    "num_of_entries": 4085,
     "links": [
         {
             "id": 3653,
@@ -4182,6 +4182,17 @@
             "last_update": "2026-06-01 21:08:34"
         },
         {
+            "id": 4402,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1576985384649490614/IMG_5267.mov?ex=6b0ee996&is=6b0d9816&hm=20f2a8399f772a0cb7f76b007fc70621404d31340143ce7c951044cb3696a8b4&",
+            "url_hash": "1821a99c571737bcdfb406fedd12978c0d17e1cb92da371ef5e780cd6cb22698",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 15:36:55"
+        },
+        {
             "id": 4392,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1576758647437009119/petal_20261130_033359.mp4?ex=6b0e166c&is=6b0cc4ec&hm=10cd6b8b7b173c0490ea60fce33139afae19e746b060f4bde0cb0107668c1511&",
             "url_hash": "1826749108f78c7fada7dada0569c7968a7b80c818dd71dcf89981e19e0a30aa",
@@ -4818,6 +4829,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-10-30 22:29:42"
+        },
+        {
+            "id": 4401,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1576903848881160292/RDT_20261130_121042.mp4?ex=6b0e9da7&is=6b0d4c27&hm=1b7e7caf19fd8d7dec4dd926e72c23a73a33a9d36eef098837bf91488fe863a0&",
+            "url_hash": "1b9c52226e8861cd0f19386c7b16a89350af7633208da5ca73709f42bebc96e2",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 10:12:55"
         },
         {
             "id": 535,
@@ -18042,6 +18064,17 @@
             "last_update": "2025-09-02 14:44:54"
         },
         {
+            "id": 4403,
+            "url": "https://fixupx.com/TheFoxipso/status/2127223459021521392",
+            "url_hash": "685723ea6fd9494839a8e6cdfd606d69e195f0f2c2277b0e631c283a976e5900",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-01 00:51:25"
+        },
+        {
             "id": 4050,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1560685067905274057/ScreenRecording_08-02-2025_21-39-44_1.mov?ex=6ad39cbc&is=6ad24b3c&hm=05b816c220f376d789ab46ec4c42b074ad585d0fe4f1fbb8eb1f333ae3aa37bd&",
             "url_hash": "6866a0813b759b08caa92e28c9845ee2911d68f92d77e44cb643af0ea8af1fb3",
@@ -18744,6 +18777,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-02-15 22:27:16"
+        },
+        {
+            "id": 4404,
+            "url": "https://klipy.com/gifs/weve-got-to-have-money-electronic-arts",
+            "url_hash": "6cd04055b1818f917b43f4283f4ce1b9fc509eaa0537dd49bdbe887c2995f158",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/weve-got-to-have-money-electronic-arts",
+            "last_update": "2026-12-01 00:58:12"
         },
         {
             "id": 169,
@@ -35893,6 +35937,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-14 13:29:57"
+        },
+        {
+            "id": 4400,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1576839123606438048/VID_20261128_011326_475.mp4?ex=6b0e615f&is=6b0d0fdf&hm=304a4164d4fb70169aeaa33a8c201b54e5e0a9d2011a761bd6f020fe45932f5d&",
+            "url_hash": "ce9c45b7464950fdd0f0fdb35addac5152db3ddecfba9dcf478764eac9e7569a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-11-30 05:55:44"
         },
         {
             "id": 4071,

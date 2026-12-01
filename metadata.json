@@ -1,5 +1,5 @@
 {
-    "last_update": "2026-11-30T00:59:23.144086+00:00",
+    "last_update": "2026-12-01T00:59:17.023022+00:00",
     "remote_update_interval_minutes": 1440,
     "dataset_format": "cockatoo-core",
     "dataset_author": "DominicTWHV",
@@ -17,7 +17,7 @@
         "files": "sha256",
         "domains": "none"
     },
-    "num_of_url_entries": 4080,
+    "num_of_url_entries": 4085,
     "num_of_file_entries": 1076,
     "num_of_domain_entries": 378,
     "num_of_invite_entries": 35,

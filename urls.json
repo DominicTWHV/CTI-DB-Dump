@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4085,
+    "num_of_entries": 4087,
     "links": [
         {
             "id": 3653,
@@ -1430,6 +1430,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-07-21 11:11:44"
+        },
+        {
+            "id": 4407,
+            "url": "https://klipy.com/gifs/broke-friend",
+            "url_hash": "0884ca47ccdd09ed24ef1cfa20b6cbab6441af1bbe9f7b8b3ee7fdcdb5d61c69",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/broke-friend",
+            "last_update": "2026-12-01 21:23:26"
         },
         {
             "id": 3702,
@@ -39853,6 +39864,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-15 06:45:10"
+        },
+        {
+            "id": 4405,
+            "url": "https://youtu.be/l4gGWufoIYI?t=155",
+            "url_hash": "e41f713048d2ff351a77bb6c98ccd41b29b2eab5942823a16188a3642ba4ec0e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-01 10:52:08"
         },
         {
             "id": 3181,

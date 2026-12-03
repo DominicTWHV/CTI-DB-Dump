@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4087,
+    "num_of_entries": 4092,
     "links": [
         {
             "id": 3653,
@@ -11541,6 +11541,17 @@
             "last_update": "2026-10-06 10:21:03"
         },
         {
+            "id": 4409,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1577687878119456788/Piggies_Harpsichord.mov?ex=6b1177d6&is=6b102656&hm=a95906f6541ab5503061d2f9ed450a3b47026a88d2d43af2efafaa5f8e0accaa&",
+            "url_hash": "417e8cce36e49b9c50dbcb4b2021fad2e6a453a80808c04c8638d56cb77d2878",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-02 14:08:22"
+        },
+        {
             "id": 4279,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1570694820731691008/RDT_20261113_085951.mp4?ex=6af8070b&is=6af6b58b&hm=ab27cde959cfd9208c9b28931fb521725d33e5fae4dfc730ee4c2a3c1c3b22e7&",
             "url_hash": "418728ed6b72649649de0d861d23df69a1922365c1eee94bc1510f0ed6664dc4",
@@ -17866,6 +17877,17 @@
             "last_update": "2026-11-27 05:58:00"
         },
         {
+            "id": 4412,
+            "url": "https://www.lcsc.com/product-detail/C55535533.html?s_z=n_q_t_Sky13351&spm=wm.fly.bg.1.stp___wm.ssy.tc.0.tz&lcsc_vid=FgNdVFQFRANeVlVeFAddBAdQQ1FbVlwDQFdZAwVVEQQxVlNfQVNdVl1WQVhcVzsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D",
+            "url_hash": "67596c166d59ba13c45b2577cdbcb62478f1ecb30c1f8d07806ac48d1728e381",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-02 17:23:39"
+        },
+        {
             "id": 319,
             "url": "https://www.turbosquid.com/3d-models/golden-eagle-animated-1442542",
             "url_hash": "675c0c57d86af80c56f21c04ca251838113bfd3f2cae156ad404825ffaca416f",
@@ -21670,6 +21692,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-21 00:33:22"
+        },
+        {
+            "id": 4410,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1577716225792942202/RDT_20261202_180038.mp4?ex=6b11923c&is=6b1040bc&hm=a204cdc89755089482f90c644d720f0206732c623d5ee4afdfd3842b24e7d35f&",
+            "url_hash": "7e776d9d271f230ba39a473c5b9af75acdbad16b958c897bfad32f3add460fcf",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-02 16:01:01"
         },
         {
             "id": 3839,
@@ -27291,6 +27324,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-01-04 14:50:24"
+        },
+        {
+            "id": 4411,
+            "url": "https://klipy.com/gifs/linux-bsod",
+            "url_hash": "9ce319ec4b622d46e550b5175d6036415d1dfbaa56288fda0ffa1e1bca0a9805",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/linux-bsod",
+            "last_update": "2026-12-02 16:50:40"
         },
         {
             "id": 834,
@@ -34518,6 +34562,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-07 19:59:41"
+        },
+        {
+            "id": 4408,
+            "url": "https://xfixup.com/Km0107_39/status/2127565011027632405",
+            "url_hash": "c6df012e255ce3559d3c2fd0fa024321a9370b4898b2e572e2e017b4ed8ffdc9",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://xfixup.com/Km0107_39/status/2127565011027632405",
+            "last_update": "2026-12-02 01:31:41"
         },
         {
             "id": 3377,

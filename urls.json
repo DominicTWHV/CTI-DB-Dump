@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4092,
+    "num_of_entries": 4098,
     "links": [
         {
             "id": 3653,
@@ -6382,6 +6382,17 @@
             "last_update": "2025-08-10 14:55:48"
         },
         {
+            "id": 4415,
+            "url": "https://tenor.com/view/emiru-gif-25183660",
+            "url_hash": "24119aa6e3c5275a4b19c7854f3f6e5b893f01cc0574ef553b082893a3019164",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-03 14:18:50"
+        },
+        {
             "id": 3757,
             "url": "https://www.youtube.com/shorts/Tm281_cHaJ0",
             "url_hash": "2424f683c8e6ee5a68b9a31a24e2be486de3297fc25a40a93981f6eedde35358",
@@ -11033,6 +11044,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-10-11 21:05:45"
+        },
+        {
+            "id": 4416,
+            "url": "https://www.kkinstagram.com/reel/DgcvP2lhAxb/",
+            "url_hash": "3e7870963d0788beafc104c8f9835a07951de6f81344de83c8a057545f1b0ac7",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-03 15:07:34"
         },
         {
             "id": 4252,
@@ -25896,6 +25918,17 @@
             "last_update": "2026-04-04 12:10:05"
         },
         {
+            "id": 4417,
+            "url": "https://www.lcsc.com/product-detail/C2650334.html?spm=wm.gwc.xh.8.tp___wm.sy.ssl.gwc&lcsc_vid=FgNdVFQFRANeVlVeFAddBAdQQ1FbVlwDQFdZAwVVEQQxVlNfQVJeV1ZeR1VZVjtW",
+            "url_hash": "95b0f76394841661b2d6b57ef24be36a8e1a0079e9c87aae6f2ca2ac7a146562",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-03 16:22:38"
+        },
+        {
             "id": 1909,
             "url": "https://tenor.com/view/spongebob-spongebob-squarepants-spongebob-season-6-truth-or-square-spongebob-truth-or-square-gif-14618301320258983224",
             "url_hash": "95e2c3d2b3b706d42c4242f36cb3a7edc661a63a451964788c27bfdd6d1ad09c",
@@ -34212,6 +34245,17 @@
             "last_update": "2025-11-05 17:56:47"
         },
         {
+            "id": 4413,
+            "url": "https://fixupx.com/beeeemooooo/status/2081668713183686745",
+            "url_hash": "c4e3b7ac1e8cc696cda856adde538927248f8bc6527b911234281d302998415d",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-03 06:52:34"
+        },
+        {
             "id": 3812,
             "url": "https://klipy.com/gifs/oh-thats-ai-spongebob",
             "url_hash": "c4ef116a65f8c118d00eaa191337f3b0791e95d51e6ae8477f5c3c9ab0ea3a07",
@@ -38854,6 +38898,17 @@
             "last_update": "2026-01-04 11:51:36"
         },
         {
+            "id": 4414,
+            "url": "https://www.youtube.com/watch?v=52i14wYBef8",
+            "url_hash": "dd36fb2c805d750f117dfe59e85e3c2fd0400dc81ac6ea71a720cf3b18c68686",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-03 12:18:03"
+        },
+        {
             "id": 2808,
             "url": "https://tenor.com/view/gta-lester-just-like-the-old-days-good-times-the-good-old-days-gif-22623427",
             "url_hash": "dd393aed448d1bf772ac29a7741d72047be6fcb3108110977722bdaf76ff5be3",
@@ -40238,6 +40293,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-06-22 07:03:59"
+        },
+        {
+            "id": 4418,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1578159865992323192/YouCut_20261202_114545530.mp4?ex=6b132f68&is=6b11dde8&hm=b048a78ea993c77481bf9c1695bb96356d2b565f9bcfd42d05ffec9e35ab28d5&",
+            "url_hash": "e63b3be358893daa536375f1ce4cfa9c36512fe88a325f0dd4426a7948fe2a92",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-03 21:23:53"
         },
         {
             "id": 2598,

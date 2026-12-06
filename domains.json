@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 378,
+    "num_of_entries": 379,
     "domains": [
         {
             "domain": "9cache.com",
@@ -147,11 +147,11 @@
         },
         {
             "domain": "amazon.de",
-            "times_seen": 5,
+            "times_seen": 6,
             "scan_result": "[DATA REDACTED]",
             "typing": null,
             "is_whitelisted": 0,
-            "last_update": "2026-11-24 19:54:55"
+            "last_update": "2026-12-01 19:14:08"
         },
         {
             "domain": "amazon.in",
@@ -211,11 +211,11 @@
         },
         {
             "domain": "apple.com",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "typing": "Shopping",
             "is_whitelisted": 1,
-            "last_update": "2026-05-17 19:16:31"
+            "last_update": "2026-12-04 14:33:56"
         },
         {
             "domain": "archive.org",
@@ -304,6 +304,14 @@
             "typing": "Unknown",
             "is_whitelisted": 0,
             "last_update": "2026-11-15 12:02:43"
+        },
+        {
+            "domain": "bambulab.com",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "typing": "Shopping",
+            "is_whitelisted": 1,
+            "last_update": "2026-12-05 18:39:31"
         },
         {
             "domain": "batteryhookup.com",
@@ -595,11 +603,11 @@
         },
         {
             "domain": "discordapp.com",
-            "times_seen": 1205,
+            "times_seen": 1218,
             "scan_result": "[DATA REDACTED]",
             "typing": "Chatting",
             "is_whitelisted": 1,
-            "last_update": "2026-11-30 00:58:28"
+            "last_update": "2026-12-05 16:22:23"
         },
         {
             "domain": "discordapp.net",
@@ -883,11 +891,11 @@
         },
         {
             "domain": "fixupx.com",
-            "times_seen": 337,
+            "times_seen": 340,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 1,
-            "last_update": "2026-11-29 02:19:59"
+            "last_update": "2026-12-05 04:28:45"
         },
         {
             "domain": "fixvx.com",
@@ -995,11 +1003,11 @@
         },
         {
             "domain": "fxtwitter.com",
-            "times_seen": 12,
+            "times_seen": 14,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 1,
-            "last_update": "2026-11-06 22:25:58"
+            "last_update": "2026-12-05 15:01:16"
         },
         {
             "domain": "gadgetcity.com.au",
@@ -1323,11 +1331,11 @@
         },
         {
             "domain": "instagram.com",
-            "times_seen": 10,
+            "times_seen": 11,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 1,
-            "last_update": "2026-11-10 00:12:49"
+            "last_update": "2026-12-05 18:01:20"
         },
         {
             "domain": "instructables.com",
@@ -1483,11 +1491,11 @@
         },
         {
             "domain": "kkinstagram.com",
-            "times_seen": 129,
+            "times_seen": 130,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 1,
-            "last_update": "2026-11-04 23:07:34"
+            "last_update": "2026-12-03 15:07:34"
         },
         {
             "domain": "kktiktok.com",
@@ -1515,11 +1523,11 @@
         },
         {
             "domain": "klipy.com",
-            "times_seen": 284,
+            "times_seen": 290,
             "scan_result": "[DATA REDACTED]",
-            "typing": "Unknown",
+            "typing": "Social Media",
             "is_whitelisted": 0,
-            "last_update": "2026-11-30 00:51:35"
+            "last_update": "2026-12-05 05:43:18"
         },
         {
             "domain": "kmart.com.au",
@@ -1571,11 +1579,11 @@
         },
         {
             "domain": "lcsc.com",
-            "times_seen": 11,
+            "times_seen": 13,
             "scan_result": "[DATA REDACTED]",
             "typing": "Shopping",
             "is_whitelisted": 1,
-            "last_update": "2026-05-24 03:40:57"
+            "last_update": "2026-12-03 16:22:38"
         },
         {
             "domain": "learnopengl.com",
@@ -2523,11 +2531,11 @@
         },
         {
             "domain": "tenor.com",
-            "times_seen": 864,
+            "times_seen": 865,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-11-27 08:22:20"
+            "last_update": "2026-12-03 14:18:50"
         },
         {
             "domain": "tensorflow.org",
@@ -2947,11 +2955,11 @@
         },
         {
             "domain": "x.com",
-            "times_seen": 166,
+            "times_seen": 167,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 1,
-            "last_update": "2026-11-28 22:39:45"
+            "last_update": "2026-12-05 04:10:42"
         },
         {
             "domain": "xda-developers.com",
@@ -2963,11 +2971,11 @@
         },
         {
             "domain": "xfixup.com",
-            "times_seen": 10,
+            "times_seen": 11,
             "scan_result": "[DATA REDACTED]",
-            "typing": "Social Media",
+            "typing": "Unknown",
             "is_whitelisted": 0,
-            "last_update": "2026-11-09 05:57:40"
+            "last_update": "2026-12-02 01:31:41"
         },
         {
             "domain": "xhscdn.com",
@@ -2987,19 +2995,19 @@
         },
         {
             "domain": "youtu.be",
-            "times_seen": 233,
+            "times_seen": 234,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-11-28 20:00:45"
+            "last_update": "2026-12-01 10:52:08"
         },
         {
             "domain": "youtube.com",
-            "times_seen": 342,
+            "times_seen": 344,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-11-30 00:55:40"
+            "last_update": "2026-12-05 18:16:24"
         },
         {
             "domain": "yxtwitter.com",

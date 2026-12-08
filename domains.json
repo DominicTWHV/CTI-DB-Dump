@@ -1,6 +1,14 @@
 {
-    "num_of_entries": 380,
+    "num_of_entries": 382,
     "domains": [
+        {
+            "domain": "18650batterystore.com",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "typing": "Shopping",
+            "is_whitelisted": 0,
+            "last_update": "2026-12-07 12:22:18"
+        },
         {
             "domain": "9cache.com",
             "times_seen": 1,
@@ -603,11 +611,11 @@
         },
         {
             "domain": "discordapp.com",
-            "times_seen": 1228,
+            "times_seen": 1231,
             "scan_result": "[DATA REDACTED]",
             "typing": "Chatting",
             "is_whitelisted": 1,
-            "last_update": "2026-12-06 17:00:53"
+            "last_update": "2026-12-07 22:39:30"
         },
         {
             "domain": "discordapp.net",
@@ -891,11 +899,11 @@
         },
         {
             "domain": "fixupx.com",
-            "times_seen": 340,
+            "times_seen": 341,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 1,
-            "last_update": "2026-12-05 04:28:45"
+            "last_update": "2026-12-08 00:07:55"
         },
         {
             "domain": "fixvx.com",
@@ -1499,11 +1507,11 @@
         },
         {
             "domain": "kkinstagram.com",
-            "times_seen": 130,
+            "times_seen": 132,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 1,
-            "last_update": "2026-12-03 15:07:34"
+            "last_update": "2026-12-07 12:03:37"
         },
         {
             "domain": "kktiktok.com",
@@ -1531,11 +1539,11 @@
         },
         {
             "domain": "klipy.com",
-            "times_seen": 292,
+            "times_seen": 296,
             "scan_result": "[DATA REDACTED]",
-            "typing": "Unknown",
+            "typing": "Entertainment",
             "is_whitelisted": 0,
-            "last_update": "2026-12-06 15:47:49"
+            "last_update": "2026-12-07 22:30:56"
         },
         {
             "domain": "kmart.com.au",
@@ -1587,11 +1595,11 @@
         },
         {
             "domain": "lcsc.com",
-            "times_seen": 13,
+            "times_seen": 14,
             "scan_result": "[DATA REDACTED]",
             "typing": "Shopping",
             "is_whitelisted": 1,
-            "last_update": "2026-12-03 16:22:38"
+            "last_update": "2026-12-07 12:24:19"
         },
         {
             "domain": "learnopengl.com",
@@ -2539,11 +2547,11 @@
         },
         {
             "domain": "tenor.com",
-            "times_seen": 865,
+            "times_seen": 867,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-12-03 14:18:50"
+            "last_update": "2026-12-07 10:49:48"
         },
         {
             "domain": "tensorflow.org",
@@ -2818,6 +2826,14 @@
             "last_update": "2025-11-25 21:03:40"
         },
         {
+            "domain": "viagrid.io",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "typing": "Unknown",
+            "is_whitelisted": 0,
+            "last_update": "2026-12-07 18:26:27"
+        },
+        {
             "domain": "videocardz.com",
             "times_seen": 1,
             "scan_result": "[DATA REDACTED]",
@@ -3011,11 +3027,11 @@
         },
         {
             "domain": "youtube.com",
-            "times_seen": 348,
+            "times_seen": 349,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-12-06 17:05:23"
+            "last_update": "2026-12-07 13:49:34"
         },
         {
             "domain": "yxtwitter.com",

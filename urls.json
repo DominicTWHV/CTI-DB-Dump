@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4137,
+    "num_of_entries": 4152,
     "links": [
         {
             "id": 3653,
@@ -770,6 +770,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-27 18:08:12"
+        },
+        {
+            "id": 4468,
+            "url": "https://www.lcsc.com/product-detail/C19184125.html?spm=wm.gwc.xh.12.tp___wm.sxq.ssl.gwc&lcsc_vid=FgNdVFQFRANeVlVeFAddBAdQQ1FbVlwDQFdZAwVVEQQxVlNfQVReXlVVRFJZUDsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D",
+            "url_hash": "048d3427eae25e87e8b9c7032eb43dee5134893795a67eb13a41dc2e5b0c40b8",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 12:24:19"
         },
         {
             "id": 2842,
@@ -1617,6 +1628,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-12-11 09:09:25"
+        },
+        {
+            "id": 4470,
+            "url": "https://viagrid.io/news/welcome-to-vellux",
+            "url_hash": "09d6be0b58d422b8f1c8641ed1d55aeee9d1de84e3bd8ad8d0c4d8e146998f41",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://viagrid.io/news/welcome-to-vellux",
+            "last_update": "2026-12-07 18:26:27"
         },
         {
             "id": 3704,
@@ -6866,6 +6888,17 @@
             "last_update": "2026-04-17 23:34:05"
         },
         {
+            "id": 4463,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1579447841791676499/VID_20261206_170900.mp4?ex=6b17deee&is=6b168d6e&hm=7e6836c633865a44fefaee01235ff1deeff51cc201f900634d0621a423653997&",
+            "url_hash": "26e7b374e71eb14467bca3e805c8377b0a32c2557e7b5e7ef78ad85864cb514f",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 10:41:51"
+        },
+        {
             "id": 1366,
             "url": "https://www.youtube.com/shorts/hM8PPLMSg-E",
             "url_hash": "26e7ed3925836f9e9be3e9f4e5b026f10fcbc84d0fe99fd5333b958df73f1024",
@@ -8503,6 +8536,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-11-16 12:48:02"
+        },
+        {
+            "id": 4461,
+            "url": "https://klipy.com/gifs/nub-nub-cat-29",
+            "url_hash": "315086f25a65eac8118f0cc1229dd78ba6a1a112127512b39460c9bbaea3915b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/nub-nub-cat-29",
+            "last_update": "2026-12-07 05:43:26"
         },
         {
             "id": 3980,
@@ -12850,6 +12894,17 @@
             "last_update": "2026-08-05 07:10:22"
         },
         {
+            "id": 4465,
+            "url": "https://www.kkinstagram.com/reel/DgnESe-Pw4l",
+            "url_hash": "4777e4ac11ced07cada6a4526af815733583332b307a1a38eb51fb5bb17bc5df",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 11:39:30"
+        },
+        {
             "id": 666,
             "url": "https://github.com/cheops/JC1060P470C_I_W",
             "url_hash": "479e5fe0af892397828cd075ee10c231411660379a6ca4822e6ba9f53050fb7e",
@@ -14621,6 +14676,17 @@
             "last_update": "2026-04-04 15:48:21"
         },
         {
+            "id": 4467,
+            "url": "https://www.18650batterystore.com/products/samsung-35e-protected?_pos=2&_psq=protected&_psid=3457fa8e0&_ss=e",
+            "url_hash": "522e342f575d47b08462de9b3a224fe572f0538c0c1cf055031e3d2ba67d8e68",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://www.18650batterystore.com/products/samsung-35e-protected?_pos=2&_psq=protected&_psid=3457fa8e0&_ss=e",
+            "last_update": "2026-12-07 12:22:18"
+        },
+        {
             "id": 2979,
             "url": "https://x.com/LusiRoy8/status/2060351601139974264?s=20",
             "url_hash": "522edb9a9f2eb1620e9bd406cf8dfe65aa117cce30dea4efd7c51abf9ede6199",
@@ -15796,6 +15862,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-05 07:21:28"
+        },
+        {
+            "id": 4464,
+            "url": "https://tenor.com/view/todo-chiquito-todo-infladito-miren-un-capacitor-gif-14111935019037181089",
+            "url_hash": "58bcd9e874517ffdf6ec48faba481b97c9c93964ae18f36744c8f417485c7ab6",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 10:49:48"
         },
         {
             "id": 219,
@@ -19351,6 +19428,28 @@
             "last_update": "2026-07-25 18:15:23"
         },
         {
+            "id": 4471,
+            "url": "https://klipy.com/gifs/sealyx-naked-gun",
+            "url_hash": "6e5e9113fe4510b358eb01748f1610af9c9d2a2f6bdcd2c105352fd2a70413b6",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/sealyx-naked-gun",
+            "last_update": "2026-12-07 22:30:56"
+        },
+        {
+            "id": 4466,
+            "url": "https://www.kkinstagram.com/reel/DgmoYD9xVP4",
+            "url_hash": "6e66d45ddb298b8927a7683d7608c2e791e58a1f5be0a362a5c38f29eca99880",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 12:03:37"
+        },
+        {
             "id": 1065,
             "url": "https://github.com/ranaumarnadeem/OpenTestability",
             "url_hash": "6e7f69696bbe42874786553064eff6f3ac729a986c718dc4e082e57a2efc5932",
@@ -20748,6 +20847,17 @@
             "last_update": "2026-04-03 13:40:32"
         },
         {
+            "id": 4469,
+            "url": "https://youtube.com/shorts/CKJ88VZXOYA",
+            "url_hash": "76b6724925ad3ad746a187580e1e8d23b076eb71cc19da9cc883fd81a9f8a650",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 13:49:34"
+        },
+        {
             "id": 3934,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1554720504638738464/RDT_20260930_080333.mp4?backend=b2&ex=6abde9cd&is=6abc984d&hm=dd9c9e238185c71b86fe6e5bfc15314d228228bef0f75dcdfc146b0c9bccb50a&",
             "url_hash": "76b8b6f53ebdef3fa3874aa26e4b8c8ac51daf63433cb060deeb095259c65a1b",
@@ -21362,6 +21472,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-09-03 16:11:03"
+        },
+        {
+            "id": 4459,
+            "url": "https://cdn.discordapp.com/attachments/1074969871080767549/1579333219097255966/IMG_5573.mov?ex=6b17742e&is=6b1622ae&hm=3a5a8a20b6c9d4f6110841d49c176f58a2177b21fd49f1f586961b149fa33543&",
+            "url_hash": "7b564f6a48fcc17076e364c80a0022c9b856c88c265bd67200a3ccc613c33c30",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 03:06:23"
         },
         {
             "id": 2058,
@@ -27082,6 +27203,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-10-27 19:06:13"
+        },
+        {
+            "id": 4460,
+            "url": "https://klipy.com/gifs/shine-bright",
+            "url_hash": "9a98ee07df1b195a3a3201cd818c0ae2ba9fa516fd9c606e205fe3e5be2d02df",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/shine-bright",
+            "last_update": "2026-12-07 04:11:17"
         },
         {
             "id": 2343,
@@ -33214,12 +33346,12 @@
             "id": 4120,
             "url": "https://tenor.com/view/electroboom-electrolytic-capacitor-explosion-electroboom-electrolytic-capacitor-explosion-unexpected-funny-gif-5008529604251770741",
             "url_hash": "bd5c3b5b53f70cd6053ca41de642bbf856760d39ab6d2efb0c8498139b8f0348",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-10-26 00:37:17"
+            "last_update": "2026-12-07 01:03:06"
         },
         {
             "id": 1893,
@@ -33893,6 +34025,17 @@
             "last_update": "2025-11-23 12:53:55"
         },
         {
+            "id": 4472,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1579628446181621921/RPReplay_Final1653719359.mov?ex=6b188721&is=6b1735a1&hm=6ea46dc306d3984bb0a4824b00fc2f11f947fafb87c8db0c334d8e17110fe713&",
+            "url_hash": "c17edada66a82685bd5cd50b043aa40358d62ac43de050d1492723bc24649213",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-07 22:39:30"
+        },
+        {
             "id": 453,
             "url": "https://v.redd.it/54sc4utzc3rf1/DASH_720.mp4",
             "url_hash": "c191a3b28717c43d4f36e9b783faa4e58daa50800c1ac4a1500c70a0113c93fd",
@@ -34397,6 +34540,17 @@
             "is_redirect": 0,
             "downstream_target": "https://imgur.com/2GP03oe",
             "last_update": "2025-12-14 00:59:37"
+        },
+        {
+            "id": 4473,
+            "url": "https://fixupx.com/dictxtor_/status/2129697402428788772",
+            "url_hash": "c42f81fb24a9de4b92b85dce19d2a1604a67f7f31f02dbc0db314c44c4a8d2d5",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-08 00:07:55"
         },
         {
             "id": 1509,
@@ -39457,6 +39611,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-04 09:20:36"
+        },
+        {
+            "id": 4462,
+            "url": "https://klipy.com/gifs/shouta",
+            "url_hash": "de0086e39cf0f5cf9d49989e13ca82cab2308072e58bd93b56e57fc5f94e3bdd",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/shouta",
+            "last_update": "2026-12-07 10:18:20"
         },
         {
             "id": 1461,

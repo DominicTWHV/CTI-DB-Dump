@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4152,
+    "num_of_entries": 4160,
     "links": [
         {
             "id": 3653,
@@ -8461,6 +8461,17 @@
             "last_update": "2026-10-10 14:56:15"
         },
         {
+            "id": 4478,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1579778692710797322/stayin2.mp4?ex=6b19130f&is=6b17c18f&hm=877f4c95d9651aa9198b9e375e859d0db01f336996c6494612f03b0a97f35791&",
+            "url_hash": "30d34c5c6378108590055ca5f93abc827109cd16ca59680ee01c636134903629",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-08 08:36:32"
+        },
+        {
             "id": 1427,
             "url": "https://cdn.discordapp.com/attachments/835645409765621761/1457509846629880002/VID_20260103_234225_711.mp4?ex=695d94d2&is=695c4352&hm=8afbc604bae304da8c33a6b5087a68d09fbf0370b612040735811b59cee30f0a&",
             "url_hash": "30dd86519d75bc4f449864009a53051eefef93a7aa0bec5dcc8e34039f9c663b",
@@ -10516,6 +10527,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-07 00:39:47"
+        },
+        {
+            "id": 4477,
+            "url": "https://helpx.adobe.com/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-creative-cloud-cleaner-tool.html",
+            "url_hash": "3abb2cf8ed084915cec83331209b8e1cfe41a491da2c96bd06e3a287e0ba0554",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-08 01:30:32"
         },
         {
             "id": 3600,
@@ -27469,6 +27491,17 @@
             "last_update": "2025-09-19 08:20:40"
         },
         {
+            "id": 4480,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1579920399674777600/IMG_5615.mov?ex=6b199708&is=6b184588&hm=0470da21b8323003377c60345eb91b398cc35a73d43cca585bae1bac70d915a2&",
+            "url_hash": "9bbf8843745c98a0568e6fe0a79dbb9a32d1cd3df2c55b02a7e2032707e9d47b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-08 17:59:38"
+        },
+        {
             "id": 682,
             "url": "https://fixupx.com/libsoftiktok/status/1977762391392678231",
             "url_hash": "9bd5fee4f579020d719e4c851413b1d499e403bb711cf540fa3943baa1430ffc",
@@ -28039,6 +28072,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-06 22:36:33"
+        },
+        {
+            "id": 4481,
+            "url": "https://www.youtube.com/shorts/qs1Jy6xcoC8",
+            "url_hash": "9efb6f7007c1cbe1ad0687e622b7812fa15456277fc936eb32592861fa2ae89e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-08 19:50:57"
         },
         {
             "id": 1378,
@@ -28963,6 +29007,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-19 15:29:36"
+        },
+        {
+            "id": 4475,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1579666372294746142/2026-12-07_20-09-27.mov?ex=6b18aa73&is=6b1758f3&hm=42b175476349acfe08296daeb68593d179f7752b4478b8169650bda5327deb9b&",
+            "url_hash": "a3d3fbb7ed4e45e8465d321a705905a05325909c762e0361eac24557757b494f",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-08 01:10:12"
         },
         {
             "id": 190,
@@ -32098,6 +32153,17 @@
             "is_redirect": 0,
             "downstream_target": "https://www.reddit.com/r/dankmemes/comments/1xnsnug/tale_as_old_as_time/",
             "last_update": "2026-11-07 13:15:42"
+        },
+        {
+            "id": 4476,
+            "url": "https://helpx.adobe.com/creative-cloud/apps/manage-apps/creative-cloud-desktop-app/uninstall-creative-cloud-desktop-app.html",
+            "url_hash": "b61add923bb0b9d5164b1bbb07f913f8bed7ba1faf26905cc7f7c0cf1dc71f53",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://helpx.adobe.com/creative-cloud/apps/manage-apps/creative-cloud-desktop-app/uninstall-creative-cloud-desktop-app.html",
+            "last_update": "2026-12-08 01:29:06"
         },
         {
             "id": 1086,
@@ -42649,6 +42715,17 @@
             "last_update": "2026-09-03 03:43:55"
         },
         {
+            "id": 4474,
+            "url": "https://youtu.be/yCMv-lNXWnQ",
+            "url_hash": "f01fce83c2c7984d925f3cc84ae847adc470f26a39cdd69efd64e95f1f4d5550",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-08 01:03:49"
+        },
+        {
             "id": 4447,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1579153053741748355/lv_0_20261206203953.mp4?ex=6b16cc63&is=6b157ae3&hm=90e3c581eeee2401940b51508adcbbd071d22036beebbc01182a867818f5df27&",
             "url_hash": "f0294342e3add570bd4751dbf365883e4ac58062136266b1a5d349b25c66ec5d",
@@ -44044,6 +44121,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-10-17 22:52:58"
+        },
+        {
+            "id": 4479,
+            "url": "https://klipy.com/gifs/viola-18",
+            "url_hash": "f7f40d61ca5a3532b214780c9fbd91cffb838d8385962f0187785181edba3833",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/viola-18",
+            "last_update": "2026-12-08 15:54:40"
         },
         {
             "id": 1158,

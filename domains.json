@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 382,
+    "num_of_entries": 383,
     "domains": [
         {
             "domain": "18650batterystore.com",
@@ -40,6 +40,14 @@
             "typing": "Shopping",
             "is_whitelisted": 1,
             "last_update": "2026-11-21 18:42:39"
+        },
+        {
+            "domain": "adobe.com",
+            "times_seen": 2,
+            "scan_result": "[DATA REDACTED]",
+            "typing": "Internet Services",
+            "is_whitelisted": 1,
+            "last_update": "2026-12-08 01:30:32"
         },
         {
             "domain": "advantech.com",
@@ -611,11 +619,11 @@
         },
         {
             "domain": "discordapp.com",
-            "times_seen": 1231,
+            "times_seen": 1234,
             "scan_result": "[DATA REDACTED]",
             "typing": "Chatting",
             "is_whitelisted": 1,
-            "last_update": "2026-12-07 22:39:30"
+            "last_update": "2026-12-08 17:59:38"
         },
         {
             "domain": "discordapp.net",
@@ -1539,11 +1547,11 @@
         },
         {
             "domain": "klipy.com",
-            "times_seen": 296,
+            "times_seen": 297,
             "scan_result": "[DATA REDACTED]",
-            "typing": "Entertainment",
+            "typing": "Unknown",
             "is_whitelisted": 0,
-            "last_update": "2026-12-07 22:30:56"
+            "last_update": "2026-12-08 15:54:40"
         },
         {
             "domain": "kmart.com.au",
@@ -3019,19 +3027,19 @@
         },
         {
             "domain": "youtu.be",
-            "times_seen": 238,
+            "times_seen": 239,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-12-06 19:50:20"
+            "last_update": "2026-12-08 01:03:49"
         },
         {
             "domain": "youtube.com",
-            "times_seen": 349,
+            "times_seen": 350,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-12-07 13:49:34"
+            "last_update": "2026-12-08 19:50:57"
         },
         {
             "domain": "yxtwitter.com",

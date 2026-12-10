@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4160,
+    "num_of_entries": 4162,
     "links": [
         {
             "id": 3653,
@@ -1331,6 +1331,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-10-26 16:00:44"
+        },
+        {
+            "id": 4483,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1580332129664106606/ScreenRecording_08-23-2026_15-47-20_1.mov?ex=6b1b167c&is=6b19c4fc&hm=bbbfebeb9cedfb632ebe023dcd5e65519428118b44fc7256c7328a27d5b40270&",
+            "url_hash": "08064f1ca108ab8e67148793d15f76154edca9e0b6faa1348d672234a0b21d89",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-09 21:15:41"
         },
         {
             "id": 564,
@@ -15675,6 +15686,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-22 19:25:42"
+        },
+        {
+            "id": 4482,
+            "url": "https://klipy.com/gifs/sad-10854",
+            "url_hash": "57ba2a53e90f115bbf573ce6c60261f0ede7777ab47e778d722b28af50f70b97",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/sad-10854",
+            "last_update": "2026-12-09 20:07:30"
         },
         {
             "id": 3963,

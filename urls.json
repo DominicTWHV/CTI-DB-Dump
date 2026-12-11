@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4162,
+    "num_of_entries": 4172,
     "links": [
         {
             "id": 3653,
@@ -12080,6 +12080,17 @@
             "last_update": "2025-09-02 12:45:05"
         },
         {
+            "id": 4488,
+            "url": "https://x.com/GeneralStaffUA/status/2130678057388155006?s=20",
+            "url_hash": "42efe9de0e4d8ae6b245ee95720e8a40297693afce51bcdaba9733a81a238081",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-10 09:26:14"
+        },
+        {
             "id": 1559,
             "url": "https://fixupx.com/MaximumADHD/status/2012216400257888318?s=20",
             "url_hash": "431de40c0a6be36ed1916d2f88adfc4d9a454c7b6036bbf964e58d62ca295eb3",
@@ -12474,6 +12485,17 @@
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/lock-in-cat-locks-in",
             "last_update": "2026-10-27 22:12:09"
+        },
+        {
+            "id": 4484,
+            "url": "https://cdn.discordapp.com/attachments/1452992336492494982/1561414956140728330/Gajiji.gif",
+            "url_hash": "4521bfe6687b27b7eba34ed71d4891ba973165ba4059041fb631be568a0c5ade",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-10 02:09:50"
         },
         {
             "id": 536,
@@ -17635,6 +17657,17 @@
             "last_update": "2025-12-03 00:14:16"
         },
         {
+            "id": 4486,
+            "url": "https://youtube.com/shorts/88ujprFyFlk",
+            "url_hash": "64215b563c102f2fffd456eabbb2f0fe4e31620a95551c0a028cb9f29bbbdb3c",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-10 08:23:55"
+        },
+        {
             "id": 192,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1410918337847758868/lv_0_20250828192429.mp4?ex=68b2c399&is=68b17219&hm=2166a207e897355a56cdbbfb7b161c7857920222a7bcd1be40751fad2b7afa05&",
             "url_hash": "6425bbed951a45fa72eebd44550464a4cbf9d69524ee34ba5cb48396994af239",
@@ -19032,6 +19065,17 @@
             "last_update": "2025-10-08 12:36:54"
         },
         {
+            "id": 4485,
+            "url": "https://cdn.discordapp.com/attachments/1265317491131813951/1520785500099842181/NoxSPEEEEEEEEENFLASH.gif",
+            "url_hash": "6bf8a7f85f5c5e2a98b4084ab46c56e306d9b807075f4baabe712de4009056ab",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-10 06:50:18"
+        },
+        {
             "id": 1413,
             "url": "https://www.kkinstagram.com/reel/DRsIscpE3O0/?igsh=MTR2Z2puY3BiNXg0eQ==",
             "url_hash": "6c0a617bba5f433a3582075435ea3a5453562b71da74401ad35ca47450f4c5b3",
@@ -19778,6 +19822,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-06-05 23:16:37"
+        },
+        {
+            "id": 4487,
+            "url": "https://klipy.com/gifs/casualties-unknown-expie-water",
+            "url_hash": "70846cb2b102bb931c77c95df9b6b67ef83a0b123e3f6abe64326e1598af8f8a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/casualties-unknown-expie-water",
+            "last_update": "2026-12-10 08:40:54"
         },
         {
             "id": 2618,
@@ -20966,6 +21021,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-18 12:19:31"
+        },
+        {
+            "id": 4492,
+            "url": "https://klipy.com/gifs/i-cant-even-see-you-sir-i-am-blind",
+            "url_hash": "77385f8a779f131b5010861091e84d0a3eebdac95a07940b586d747a09243ec8",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/i-cant-even-see-you-sir-i-am-blind",
+            "last_update": "2026-12-10 21:29:23"
         },
         {
             "id": 2032,
@@ -28635,6 +28701,17 @@
             "last_update": "2026-06-05 03:49:03"
         },
         {
+            "id": 4493,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1580711126948249641/ScreenRecording_02-25-2025_19-40-14_1.mov?ex=6b1c7774&is=6b1b25f4&hm=4055d3bb6668d1eccd1d798852fb73843a7c24c2cd32d9825485e3ffdcdb3778&",
+            "url_hash": "a1c20708fe82fb5a2b842317000a7b9fa65de55fcd5e901456c3721092079f8c",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-10 22:21:41"
+        },
+        {
             "id": 2384,
             "url": "https://cdn.discordapp.com/attachments/818993047424598058/1488237783305683284/VID_20260330_140414_671.mp4?ex=69cc0cf1&is=69cabb71&hm=276890525adef2eb6588b432b2985c5e8e08b36e54b6a8d15ddcf4838951cf94&",
             "url_hash": "a1d3a102cf245b5900ca1ae1d7657d6438d53805c9cba9eebaac43a7e714b156",
@@ -29557,6 +29634,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-21 01:30:02"
+        },
+        {
+            "id": 4490,
+            "url": "https://klipy.com/gifs/trump-donald-trump-106",
+            "url_hash": "a786586217d6cbd952e281134da2a4f45ca292de24307ffb0a36a2c21d7703dd",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/trump-donald-trump-106",
+            "last_update": "2026-12-10 16:13:19"
         },
         {
             "id": 704,
@@ -33335,12 +33423,12 @@
             "id": 3822,
             "url": "https://klipy.com/gifs/murica-17",
             "url_hash": "bc73022ace810dedf615d71892dee4377d87acb45c6390357a19eb8c0fd68ab3",
-            "times_seen": 3,
+            "times_seen": 4,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/murica-17",
-            "last_update": "2026-11-23 10:42:43"
+            "last_update": "2026-12-10 15:55:10"
         },
         {
             "id": 4173,
@@ -38172,6 +38260,17 @@
             "last_update": "2026-02-12 13:34:22"
         },
         {
+            "id": 4489,
+            "url": "https://klipy.com/gifs/trump-trump-epstein",
+            "url_hash": "d5aa120b3791d422a1f09ca68217546c74bc9ee9b9dabac6358b150dff6190b2",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/trump-trump-epstein",
+            "last_update": "2026-12-10 16:04:47"
+        },
+        {
             "id": 699,
             "url": "https://fixupx.com/NathanielSami/status/1978147445633634537",
             "url_hash": "d5bb55822bc1ce2a430affda9c0d659701a3de9452dcbb60ce06639672678458",
@@ -42779,6 +42878,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-12 20:02:18"
+        },
+        {
+            "id": 4491,
+            "url": "https://klipy.com/gifs/thinking-breathe",
+            "url_hash": "f03d245788f9a84555f45228bbf94e2e79bf28bb92ea61b793eafd7042eb3c9d",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/thinking-breathe",
+            "last_update": "2026-12-10 19:20:38"
         },
         {
             "id": 788,

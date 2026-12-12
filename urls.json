@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4172,
+    "num_of_entries": 4183,
     "links": [
         {
             "id": 3653,
@@ -343,6 +343,17 @@
             "last_update": "2026-09-24 23:24:46"
         },
         {
+            "id": 4503,
+            "url": "https://www.instructables.com/DIY-Arc-Lighter",
+            "url_hash": "01f8129f621b154ea276a9222b3a5a225b091e0974b8303e628db1f46d037050",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://www.instructables.com/DIY-Arc-Lighter",
+            "last_update": "2026-12-11 16:28:42"
+        },
+        {
             "id": 2622,
             "url": "https://youtu.be/cu1dvIwk6pc?si=bfwNkJmzWL8mnUF3",
             "url_hash": "0208cfc7c6bdc8385cbae3e6c3744dfbb1ce585d41c0e8db4525d9c49f4413f9",
@@ -649,6 +660,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-28 13:06:15"
+        },
+        {
+            "id": 4498,
+            "url": "https://x.com/stupidtechtakes/status/2130915287176536460?a=34eJYJsgnIIevhS8M4Y&s=20",
+            "url_hash": "040337636fc8c4287883cc37dccc097557dfcb9f44372a377d57be489845c8f9",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-11 11:46:28"
         },
         {
             "id": 1880,
@@ -1639,6 +1661,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-12-11 09:09:25"
+        },
+        {
+            "id": 4495,
+            "url": "https://youtu.be/XJ351LOvpf0",
+            "url_hash": "09c02c41790dff77ddc79c14367ba31d238deb1f2ee16112282a4664d82a9891",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-11 07:40:10"
         },
         {
             "id": 4470,
@@ -3564,6 +3597,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-10-31 14:52:41"
+        },
+        {
+            "id": 4500,
+            "url": "https://klipy.com/gifs/ffs-baby-5",
+            "url_hash": "13d795e7edb625d6d8abb330b29f5ef91979dba1e4a7e63ccef941c43a1acdc8",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/ffs-baby-5",
+            "last_update": "2026-12-11 12:28:24"
         },
         {
             "id": 1868,
@@ -5808,6 +5852,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-26 02:46:49"
+        },
+        {
+            "id": 4496,
+            "url": "https://klipy.com/gifs/ishowspeed-laugh-2--k01KQCPNT2SND5QSSN3593H9RNH",
+            "url_hash": "20b5aca0dc7da2cf6a2452b67921fa6a257da1f144cea8be628531ca38478493",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/ishowspeed-laugh-2--k01KQCPNT2SND5QSSN3593H9RNH",
+            "last_update": "2026-12-11 11:13:58"
         },
         {
             "id": 3460,
@@ -9212,12 +9267,12 @@
             "id": 4148,
             "url": "https://klipy.com/gifs/madagscar-penguins-7",
             "url_hash": "34223d08b305e5341e42baa43c34defc6916563f31a0fcfdb02bdff9f7e2c7a9",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Suspicious",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/madagscar-penguins-7",
-            "last_update": "2026-10-28 00:38:47"
+            "last_update": "2026-12-11 15:50:20"
         },
         {
             "id": 1785,
@@ -16654,6 +16709,17 @@
             "is_redirect": 0,
             "downstream_target": "https://fixupx.com/TheImmortal007/status/1969612207093924350",
             "last_update": "2025-09-21 22:34:58"
+        },
+        {
+            "id": 4497,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1580906018962014238/VID-20261211-WA0003.mp4?ex=6b1d2cf6&is=6b1bdb76&hm=11281ad5ba2d0b578afd76fd2b3be642fde1e32f7abc3a2a894574d60de34554&",
+            "url_hash": "5e13e1cf50d161bc8f63535455def3fe168f82fbddfdd77d68aacf2278874158",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-11 11:16:08"
         },
         {
             "id": 742,
@@ -26237,6 +26303,17 @@
             "last_update": "2025-11-18 22:19:38"
         },
         {
+            "id": 4494,
+            "url": "https://www.youtube.com/shorts/g7xyjL7TPZ4",
+            "url_hash": "948fbe9fa29bff77ddabb4a84d6b0aa53054d8e61662da4b3e20f8dced6a2406",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-11 03:15:30"
+        },
+        {
             "id": 2615,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1495055315849445566/IMG_6343.mov?ex=69e4da44&is=69e388c4&hm=1ba0936fd7819b0aa3abe794f6e83b17e53108fa380d6f3eaa485f9e3c08f04c&",
             "url_hash": "9498435f46c88fdd69410e7ca9b0967134b4d4e055d9a938d98dfe77cc502c47",
@@ -29095,6 +29172,17 @@
             "is_redirect": 0,
             "downstream_target": "https://fixupx.com/WallStreetApes/status/1984711276581569022",
             "last_update": "2025-11-01 22:57:34"
+        },
+        {
+            "id": 4502,
+            "url": "https://cdn.discordapp.com/attachments/1106657985528352808/1580948812711858206/IMG_5744.mov?ex=6b1d54d1&is=6b1c0351&hm=8add7e3fd070ecbc99cc68f241ffe141a8be61f41105a66cea43a397e1579300&",
+            "url_hash": "a3b9297b23d8ad85d722b536f160611cc24a8a85933525df927a1c6a574cd336",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-11 14:06:10"
         },
         {
             "id": 377,
@@ -34430,6 +34518,17 @@
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/jontron-why-would-you-do-that",
             "last_update": "2026-11-06 01:05:04"
+        },
+        {
+            "id": 4501,
+            "url": "https://klipy.com/gifs/what-486",
+            "url_hash": "c2d5be3a5979dffe0e5127080fa34a05b6bed920673a6e406ef836c1b8e8db40",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/what-486",
+            "last_update": "2026-12-11 12:41:21"
         },
         {
             "id": 2181,
@@ -43001,6 +43100,17 @@
             "last_update": "2026-03-02 21:16:31"
         },
         {
+            "id": 4504,
+            "url": "https://youtu.be/tJMPaAZYQzs?si=x63ZmIZ0-vWzltWG",
+            "url_hash": "f10ef5b3049a6acc8c884b062be615c7e4026e8d55c4593d970e23438d919058",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-12 00:51:27"
+        },
+        {
             "id": 199,
             "url": "https://tenor.com/view/evil-mermaid-man-spongebob-squarepants-yell-oh-no-gif-17867154",
             "url_hash": "f11ee266d066432ffff74157b81e139e34da0e0fa398188f5fe269ff04df48f0",
@@ -44594,6 +44704,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-06-01 19:50:47"
+        },
+        {
+            "id": 4499,
+            "url": "https://www.lcsc.com/product-detail/C5723200.html?spm=wm.gwc.xh.11.tp___wm.sy.ssl.gwc&lcsc_vid=FgNdVFQFRANeVlVeFAddBAdQQ1FbVlwDQFdZAwVVEQQxVlNfQVhWXldQR1hdXztW",
+            "url_hash": "f96d392a3b81158f38ece12dcd910de8983a4b09b571e1ed5a54067b861585ae",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-11 12:15:15"
         },
         {
             "id": 4064,

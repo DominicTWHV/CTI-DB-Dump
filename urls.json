@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4183,
+    "num_of_entries": 4195,
     "links": [
         {
             "id": 3653,
@@ -662,6 +662,17 @@
             "last_update": "2026-03-28 13:06:15"
         },
         {
+            "id": 4507,
+            "url": "https://klipy.com/gifs/dunning-kruger-hit",
+            "url_hash": "03f2ce7de6f97be2b78e286d2a18b81542a99ac051bdeb75f193c1e47c941498",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/dunning-kruger-hit",
+            "last_update": "2026-12-12 07:11:46"
+        },
+        {
             "id": 4498,
             "url": "https://x.com/stupidtechtakes/status/2130915287176536460?a=34eJYJsgnIIevhS8M4Y&s=20",
             "url_hash": "040337636fc8c4287883cc37dccc097557dfcb9f44372a377d57be489845c8f9",
@@ -935,6 +946,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-10-29 23:52:18"
+        },
+        {
+            "id": 4515,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1581401782653952030/IMG_5831.mov?ex=6b1efaae&is=6b1da92e&hm=f75490dbd8e4ba4011cf076090f889b454c9a1d2136a925282c329844b6c60b9&",
+            "url_hash": "057d1c6f68b1dad2d094719b5003cfb97d4cae36d7a789bd65081d0bd7fee9f1",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-12 20:06:06"
         },
         {
             "id": 2872,
@@ -2191,6 +2213,17 @@
             "last_update": "2026-11-11 10:41:02"
         },
         {
+            "id": 4505,
+            "url": "https://klipy.com/gifs/lebron-elite",
+            "url_hash": "0c73572787c6912ee39c064b01b7dccebd6d3a98d03c2ac9cab4241dc2e48041",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/lebron-elite",
+            "last_update": "2026-12-12 03:42:21"
+        },
+        {
             "id": 1995,
             "url": "https://www.reddit.com/r/soccercirclejerk/s/moyXK9ApG5",
             "url_hash": "0c782f99cd5ab11bfb4e9c05659d0e9327cc069e887569bc0ab28a81a1161521",
@@ -3278,6 +3311,17 @@
             "is_redirect": 0,
             "downstream_target": "https://fixupx.com/BrandonRichards/status/1978961230539718972",
             "last_update": "2025-10-17 05:04:21"
+        },
+        {
+            "id": 4516,
+            "url": "https://klipy.com/gifs/thegoon-bigoldgoon-32",
+            "url_hash": "122d1e450e6714d0fe42b0f45e4e6b75ffb1a45b8d0de4f5c420ba07b467f6b2",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/thegoon-bigoldgoon-32",
+            "last_update": "2026-12-12 20:07:17"
         },
         {
             "id": 3312,
@@ -16909,6 +16953,17 @@
             "last_update": "2025-09-05 09:06:54"
         },
         {
+            "id": 4511,
+            "url": "https://cdn.discordapp.com/attachments/1074969871080767549/1581339666576179353/1000002496_378x672.mp4?ex=6b1ec0d4&is=6b1d6f54&hm=c512007325e705fc3cd56f7648c40f84741ce8cf24fb3bc901432eeea5110a1a&",
+            "url_hash": "5f27e5802d23a1955aa60f07cee2e020f0f345674321ff13c10e2c77897d0b00",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-12 15:59:17"
+        },
+        {
             "id": 1534,
             "url": "https://i.imgur.io/qcummE2.mp4",
             "url_hash": "5f3505a847b313f589820014508942c2cfb88c9f886349a6e894301db3a2f603",
@@ -17853,6 +17908,17 @@
             "is_redirect": 0,
             "downstream_target": "https://blog.poly.nomial.co.uk/2025-08-10-creating-high-quality-electronics-schematics.html",
             "last_update": "2025-11-27 02:54:46"
+        },
+        {
+            "id": 4514,
+            "url": "https://klipy.com/gifs/why-are-you-why-are-you-gay-1",
+            "url_hash": "64c00a5831ef226b2e389e8eb1f9bd50ad1dbbf3bc26f2ed4fd28c73f69a214e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/why-are-you-why-are-you-gay-1",
+            "last_update": "2026-12-12 18:27:14"
         },
         {
             "id": 4189,
@@ -26061,6 +26127,17 @@
             "last_update": "2026-05-04 20:04:58"
         },
         {
+            "id": 4509,
+            "url": "https://klipy.com/gifs/bob-bob-the-blob-2",
+            "url_hash": "93806cbc918a34d75cfbaf7642e21503dc3f36de322c4fe2f3641bc9f2de1f0a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/bob-bob-the-blob-2",
+            "last_update": "2026-12-12 09:07:28"
+        },
+        {
             "id": 883,
             "url": "https://cdn.discordapp.com/attachments/1166189164971163729/1434678945139265727/ScreenRecording_11-02-2025_16-36-37_1.mov?ex=69093463&is=6907e2e3&hm=473a509c704301c371e8aa2e184f699dc0fb67c629e860d829609024205f6ce4&",
             "url_hash": "9388b50612d44c643d2d40465f72315682580c1bcb32b4fb2f850e1f0be15fae",
@@ -30098,6 +30175,17 @@
             "last_update": "2026-03-09 22:26:37"
         },
         {
+            "id": 4512,
+            "url": "https://klipy.com/gifs/balls-10",
+            "url_hash": "a9a41278b7bde0cd5dc15ed3dba9929b6a9a9b76fd77c57be8d70048a055512c",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/balls-10",
+            "last_update": "2026-12-12 16:49:16"
+        },
+        {
             "id": 3916,
             "url": "https://cdn.discordapp.com/attachments/1074969871080767549/1554235658904801420/Screen_Recording_2026-09-28_at_3.32.25_PM-24_FPS_H264.mov?ex=6abc2641&is=6abad4c1&hm=32c1965de17802a82fc5c2c45c3c5a1837722cfa887250ae99a2e709a69e89e0&",
             "url_hash": "a9df3c2988aa8e21133595cf647f9d17764a09488614119dddb15a5ee4360ba1",
@@ -32296,6 +32384,28 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-18 14:13:07"
+        },
+        {
+            "id": 4513,
+            "url": "https://www.alldatasheet.com/datasheet-pdf/download/88237/IRF/IRL540N.html",
+            "url_hash": "b58681506695484f2ab643f1f1758fe25ce06ba9ac47de9179dc9da2605b0fcd",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://www.alldatasheet.com/datasheet-pdf/download/88237/IRF/IRL540N.html",
+            "last_update": "2026-12-12 17:46:37"
+        },
+        {
+            "id": 4510,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1581294621877866496/1000002496_378x672.mp4?ex=6b1e96e0&is=6b1d4560&hm=d715b663a5fe75263d8599afd0a1af2d545a2c9a0ed4b0e638d72d33eaca193b&",
+            "url_hash": "b58f68fad2ca4348eb7f8964f29763a0d4b871f4aa204e77d937adf5011a5b3a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-12 13:00:17"
         },
         {
             "id": 2326,
@@ -38370,6 +38480,17 @@
             "last_update": "2026-12-10 16:04:47"
         },
         {
+            "id": 4508,
+            "url": "https://cdn.discordapp.com/attachments/986022159631671307/1581223756636880896/81875630132__A500BAAB-98B6-49B3-9CA5-4F3734716180.mov?ex=6b1e54e1&is=6b1d0361&hm=7495c16ff2c57e6522f92f0dcf1c247bf8ef2e6cc26f82df80e8bd1cfe9cc77b&",
+            "url_hash": "d5afc6085a47cd8d0e4898345dcc55689f4f62d7db30b83df19bd13b4601dcb6",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-12 08:18:42"
+        },
+        {
             "id": 699,
             "url": "https://fixupx.com/NathanielSami/status/1978147445633634537",
             "url_hash": "d5bb55822bc1ce2a430affda9c0d659701a3de9452dcbb60ce06639672678458",
@@ -43516,6 +43637,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-02 19:39:04"
+        },
+        {
+            "id": 4506,
+            "url": "https://cdn.discordapp.com/attachments/1400278760607191155/1580950876393054398/image0.gif",
+            "url_hash": "f2f0ca2fe75bc9ff83b0a523ea9b9fc757e27ef17d4cdcd386e6c783fff15cf9",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-12 05:28:17"
         },
         {
             "id": 2235,

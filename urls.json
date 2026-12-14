@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4195,
+    "num_of_entries": 4202,
     "links": [
         {
             "id": 3653,
@@ -2312,6 +2312,17 @@
             "last_update": "2025-09-21 15:38:28"
         },
         {
+            "id": 4519,
+            "url": "https://xfixup.com/RecrsiveV0latil/status/2131728436687229246",
+            "url_hash": "0d17d687d8c5c551e3a73872f3a2b4f3160adfaa7a7f4b5f21acf3c4293f93fc",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://xfixup.com/RecrsiveV0latil/status/2131728436687229246",
+            "last_update": "2026-12-13 04:12:42"
+        },
+        {
             "id": 4458,
             "url": "https://youtu.be/dU6XIb91grc?t=462",
             "url_hash": "0d1f2d2b6670964277f06bdb1475515599f3661f5738f8e94eae4522b84bbf30",
@@ -4444,6 +4455,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-02-06 20:28:26"
+        },
+        {
+            "id": 4524,
+            "url": "https://wiki.polymaker.com/the-basics/3d-printing-materials/asa",
+            "url_hash": "1907704f8b32af43bfe4322f0f18c8042d9fabfc01c3998e8cae76ec96edb929",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://wiki.polymaker.com/the-basics/3d-printing-materials/asa",
+            "last_update": "2026-12-13 17:16:16"
         },
         {
             "id": 3631,
@@ -6622,6 +6644,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-06 19:58:46"
+        },
+        {
+            "id": 4520,
+            "url": "https://huggingface.co/cockatoo-dev/Mango-Cake-Beta-1211",
+            "url_hash": "24a2804a6fe3a8cc2ec3f4950568ffc3edf6439ed70e9ff09a51cd91a0af8f16",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://huggingface.co/cockatoo-dev/Mango-Cake-Beta-1211",
+            "last_update": "2026-12-13 11:34:49"
         },
         {
             "id": 2918,
@@ -16392,6 +16425,17 @@
             "last_update": "2025-12-13 11:16:58"
         },
         {
+            "id": 4518,
+            "url": "https://github.com/Awire9966/RobloxArduinoLED",
+            "url_hash": "5b928fb9ea318e75dc5948844767b15e4b497726011fb27dacc6f35132d1bb53",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-13 03:04:13"
+        },
+        {
             "id": 2441,
             "url": "https://cdn.discordapp.com/attachments/771109314059305002/1489951310202540113/RPReplay_Final1724158030.mov?ex=69d248ca&is=69d0f74a&hm=f6f0506793f2d9b5ed460c1637943eb9d0a833285cd58c131e6ff8659b792a6e&",
             "url_hash": "5ba07cdc64db3afb4497441ea4dcf834063cfae2838b0d3a8fcc710750d8dc0d",
@@ -25168,6 +25212,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-18 08:40:46"
+        },
+        {
+            "id": 4522,
+            "url": "https://lh3.googleusercontent.com/playground/AK5No5ne-cQgVUcYXdD6F8lXy7kkxb_btXBmkSaL36-mKRiUFzqIEZ8HnA0zEom-pTOxgVYFim1nMoavWCOqg8Pkq6nJiXJSWg-h729tNQYdJvK6eyTzPU0YBgLs_hdM1Z3jOph_LidXqJzM8g5exZITlphumsbOAP5yGUJzcAf2CP6VeQBVkkvgsYXd5Lvmf2UeAvKwnkNpMDin8bHbPmIleL0xrtpitt08XjiSekQ",
+            "url_hash": "8dc754b5889b6e60e4c1bf5201ffefd42d70fdf9ac0f2c341b66116e0e2bf2c2",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://lh3.googleusercontent.com/playground/AK5No5ne-cQgVUcYXdD6F8lXy7kkxb_btXBmkSaL36-mKRiUFzqIEZ8HnA0zEom-pTOxgVYFim1nMoavWCOqg8Pkq6nJiXJSWg-h729tNQYdJvK6eyTzPU0YBgLs_hdM1Z3jOph_LidXqJzM8g5exZITlphumsbOAP5yGUJzcAf2CP6VeQBVkkvgsYXd5Lvmf2UeAvKwnkNpMDin8bHbPmIleL0xrtpitt08XjiSekQ",
+            "last_update": "2026-12-13 15:55:02"
         },
         {
             "id": 3273,
@@ -38711,6 +38766,17 @@
             "last_update": "2026-01-31 23:06:43"
         },
         {
+            "id": 4517,
+            "url": "https://cdn.discordapp.com/attachments/1581507004030124073/1581507004487438416/robloxled_noaudio.webm?ex=6b1f5cac&is=6b1e0b2c&hm=f15ad75c1101ada4ff3a3e274d340f51bfaf8e5b19b9625f956d61a15601bddf&",
+            "url_hash": "d71796f1aea9f9dd33d532735b43c02d9e70408ab6536682a8fada45df83c22d",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-13 03:04:13"
+        },
+        {
             "id": 1659,
             "url": "https://www.instructables.com/Making-an-Acoustic-Levitator-or-Ultrasonic-Levitat/",
             "url_hash": "d71866db61022f4e2ae2391a2d466f88b676c24eff1880d182c1e98e3f546954",
@@ -39468,6 +39534,17 @@
             "is_redirect": 0,
             "downstream_target": "https://fixupx.com/poibotta/status/1971452986032521256",
             "last_update": "2025-09-29 09:25:55"
+        },
+        {
+            "id": 4523,
+            "url": "https://all3dp.com/2/3d-printing-asa/",
+            "url_hash": "dae5511541817bf1f9c805af611b95add153e9d06e0bd3b90720b071b4ff222f",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://all3dp.com/2/3d-printing-asa/",
+            "last_update": "2026-12-13 17:03:39"
         },
         {
             "id": 2796,

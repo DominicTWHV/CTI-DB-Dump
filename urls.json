@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4202,
+    "num_of_entries": 4217,
     "links": [
         {
             "id": 3653,
@@ -2568,12 +2568,12 @@
             "id": 4378,
             "url": "https://media1.tenor.com/m/SG0YhQcldrkAAAAC/zero-two-thinking.gif",
             "url_hash": "0e4df713c17617503cc73de9da394835499aee37a8b8147620c03e25e0760e8f",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-11-27 08:22:20"
+            "last_update": "2026-12-14 11:54:42"
         },
         {
             "id": 2406,
@@ -3014,6 +3014,17 @@
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/oxy-minecraft",
             "last_update": "2026-11-23 14:52:06"
+        },
+        {
+            "id": 4525,
+            "url": "https://huggingface.co/cockatoo-dev/Cherry-Cake-1213",
+            "url_hash": "108e9cea544979964c167092ca3a76bb992cca058c3f01ec6e08d1cecd1a0b43",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://huggingface.co/cockatoo-dev/Cherry-Cake-1213",
+            "last_update": "2026-12-14 03:26:25"
         },
         {
             "id": 1426,
@@ -4820,6 +4831,17 @@
             "last_update": "2026-02-17 19:57:46"
         },
         {
+            "id": 4530,
+            "url": "https://www.youtube.com/shorts/OAbhwuKy9d0",
+            "url_hash": "1ac3d87d79d36869240e8e4ff13f52475f891c2402bc52fc4b241beac9123c97",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 11:54:03"
+        },
+        {
             "id": 3610,
             "url": "https://cdn.discordapp.com/attachments/1101584541505830993/1543010566363156550/RPReplay_Final1634389154.mov?ex=6a935012&is=6a91fe92&hm=09f8464f2975eed0bdefcff13a752bf9330c72fe15941d5b9ff4e0fd3ea2b668&",
             "url_hash": "1ac97758ba06a1034659cdbe0cc087f57a8b5b33ff71f9c60d9c6bf5c9f1ae71",
@@ -5005,6 +5027,17 @@
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/aaronpaul-aaron-1",
             "last_update": "2026-08-15 06:02:12"
+        },
+        {
+            "id": 4534,
+            "url": "https://www.ted.com/games/cheat-sheet",
+            "url_hash": "1b601eef8d0de05f7ac1a609e43ba31bee59aead6582a48d8ec8ee7ac32b4702",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://www.ted.com/games/cheat-sheet",
+            "last_update": "2026-12-14 12:32:36"
         },
         {
             "id": 4175,
@@ -5920,6 +5953,17 @@
             "last_update": "2026-08-26 02:46:49"
         },
         {
+            "id": 4531,
+            "url": "https://www.youtube.com/shorts/QKNkNvyNxww",
+            "url_hash": "20b4761b942d94f6331f5d9943d5e674596beb5bd41850ad0a79bc2385acab4a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 11:55:16"
+        },
+        {
             "id": 4496,
             "url": "https://klipy.com/gifs/ishowspeed-laugh-2--k01KQCPNT2SND5QSSN3593H9RNH",
             "url_hash": "20b5aca0dc7da2cf6a2452b67921fa6a257da1f144cea8be628531ca38478493",
@@ -6600,6 +6644,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-09-11 15:02:44"
+        },
+        {
+            "id": 4529,
+            "url": "https://cdn.discordapp.com/attachments/812705161474605057/1581905166234296392/2AB0956D-D5D2-496F-8D18-26BDDA373AF6.mov?ex=6b20cf7e&is=6b1f7dfe&hm=5fa792cf5e0b25c3b405a175384523bec35fb7b40d10f94e722d6c87483742bd&",
+            "url_hash": "2454d195c0846f4ab1fe9c847f40a2be7d95e4e7839ec19b3ec1a836f93abca5",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 05:26:22"
         },
         {
             "id": 1050,
@@ -8965,6 +9020,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-03 23:47:09"
+        },
+        {
+            "id": 4528,
+            "url": "https://media1.tenor.com/m/biC16JiIsZ0AAAAC/another-easy-steal-steal.gif",
+            "url_hash": "326cb7ddbe8c8462bdfda5e12ac8ff569dccd43d543c5ad9e9512b3e6bd54abc",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 04:52:45"
         },
         {
             "id": 965,
@@ -23278,6 +23344,17 @@
             "last_update": "2025-11-27 12:34:26"
         },
         {
+            "id": 4527,
+            "url": "https://github.com/wgbowley/OpenLSM/issues/67",
+            "url_hash": "8447bd3b545fdc16e6d24d8b0117b6502dd33a4b8879cbfab3128379a6b3acb7",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 04:52:29"
+        },
+        {
             "id": 235,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1413158776713908376/lv_0_20250904174543.mp4?ex=68baea2b&is=68b998ab&hm=18fa094c0d586a80d20121a6082b26b6a8bc254f69eaacf06f4fea7527ea38fe&",
             "url_hash": "8452d160c33a2e46ce02c5e8815e99d46372a41362dbff24c160966daecf8fe7",
@@ -25599,6 +25676,17 @@
             "last_update": "2025-08-11 12:27:33"
         },
         {
+            "id": 4536,
+            "url": "https://www.instagram.com/reel/DgX9bSBxcvO/",
+            "url_hash": "8f96b19df1a6206d3a2a84dd8af1c9da80eb56d6a56c0c2a8fed6444da6c73ef",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 19:10:28"
+        },
+        {
             "id": 1418,
             "url": "https://de.aliexpress.com/item/1005008135562146.html",
             "url_hash": "8f9c1191e390f99a7cf83cab512e06cc88e117d7ac2b00fac38c795489c951d3",
@@ -26185,12 +26273,12 @@
             "id": 4509,
             "url": "https://klipy.com/gifs/bob-bob-the-blob-2",
             "url_hash": "93806cbc918a34d75cfbaf7642e21503dc3f36de322c4fe2f3641bc9f2de1f0a",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/bob-bob-the-blob-2",
-            "last_update": "2026-12-12 09:07:28"
+            "last_update": "2026-12-14 02:54:48"
         },
         {
             "id": 883,
@@ -27285,12 +27373,12 @@
             "id": 4379,
             "url": "https://tenor.com/view/zero-two-thinking-think-hmm-anime-gif-25548409",
             "url_hash": "997016626c58a814a30c9406343a0663c8bd7a9f2d328c81cb2555067b28a18e",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-11-27 08:22:20"
+            "last_update": "2026-12-14 11:54:42"
         },
         {
             "id": 563,
@@ -30956,6 +31044,17 @@
             "last_update": "2026-03-16 11:27:16"
         },
         {
+            "id": 4533,
+            "url": "https://klipy.com/gifs/jessica-jessica-arknights",
+            "url_hash": "ad311205c412484ffa8dd716ee0cfae366d6adc35f6311632df94f1cf2287874",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/jessica-jessica-arknights",
+            "last_update": "2026-12-14 12:30:08"
+        },
+        {
             "id": 3598,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1542299231056830564/new_electronics_hobbyists_MOT.mov?ex=6a90b997&is=6a8f6817&hm=ed36916612ec4c3614c73705447670ec4046feef8fd60d61931c0dfbe1850506&",
             "url_hash": "ad34c03345638d5a39e4fc3c9be968be3ead5269c0da0f09936ba8d04ec583ce",
@@ -32067,6 +32166,17 @@
             "last_update": "2026-06-03 23:09:27"
         },
         {
+            "id": 4537,
+            "url": "https://klipy.com/gifs/electroboom-mehdi-sadaghdar",
+            "url_hash": "b2e7e6135af1a52a55fa052bb5e80eee0fd51dfdd08e7aee5f6b5fb466c8e42e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/electroboom-mehdi-sadaghdar",
+            "last_update": "2026-12-14 21:57:53"
+        },
+        {
             "id": 2420,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1489617297382309928/A001_04031607_C044.mp4?ex=69d111b7&is=69cfc037&hm=4c9bb2a2c1dbc30ad62dc1d4802900f44bd991fedd3a353facecefbc9e538619&",
             "url_hash": "b30d2d53978e6074ecf4bf15cd97e4931fe0e4197429648d8c2b227627582509",
@@ -32142,6 +32252,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-25 18:59:39"
+        },
+        {
+            "id": 4532,
+            "url": "https://www.youtube.com/watch?v=hRGK3hwo1tI",
+            "url_hash": "b3510f36ad5f0145c76a46d1f5eb18c4023bc23497d31ef290885fa1b4aaf136",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 12:02:42"
         },
         {
             "id": 943,
@@ -36907,6 +37028,17 @@
             "last_update": "2025-11-07 14:22:54"
         },
         {
+            "id": 4538,
+            "url": "https://cdn.discordapp.com/attachments/598937564312895520/864191488169476106/higo.png?size=50&quality=lossless",
+            "url_hash": "ce6d73e26e5d9cf4e17b48764301a171b30778feee059bafda6eb882c7ccc838",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-15 00:27:51"
+        },
+        {
             "id": 1765,
             "url": "https://cdn.discordapp.com/attachments/1127844754961473647/1468223334180458497/Skiing-in-Harlem-only-in-NYC-1770121218406.mp4?ex=69833d09&is=6981eb89&hm=fc082607ba27ab6d831f8261b5d9670542a52e60034b4d1a1bfe3048e31c1917&",
             "url_hash": "ce714d42d4a04980df717021c3df36a04fc775c37627df19b3549b381de80f31",
@@ -39726,12 +39858,12 @@
             "id": 3773,
             "url": "https://tenor.com/view/another-easy-steal-steal-gif-gif-steal-gif-gets-stolem-gif-7935542554022949277",
             "url_hash": "dbd629de3b4dc81c7b075b292f78a3065fc481a16d147d2550bd0e9544f8a1e4",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-09-13 12:46:51"
+            "last_update": "2026-12-14 04:52:45"
         },
         {
             "id": 601,
@@ -41208,6 +41340,17 @@
             "last_update": "2026-05-13 00:40:27"
         },
         {
+            "id": 4535,
+            "url": "https://klipy.com/gifs/think-about-it-use-your-brain",
+            "url_hash": "e565f13b1d331c023b057b3c0d3d703cf6e51bb39693884927ab47e67b7fb875",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/think-about-it-use-your-brain",
+            "last_update": "2026-12-14 18:23:04"
+        },
+        {
             "id": 4285,
             "url": "https://cdn.discordapp.com/attachments/996882735211757639/1570937926240698469/TpuPrinting.mp4?ex=6af8e974&is=6af797f4&hm=e4d1c4339aa0bbd1c89393522688c1fa8475271615e9da92ddcbe4d471f6df63&",
             "url_hash": "e5692bcde3392c85a2485353b6fae3ceaa0be98c665d59fe4903b810acafc3a8",
@@ -41459,6 +41602,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-31 18:07:54"
+        },
+        {
+            "id": 4526,
+            "url": "https://cdn.discordapp.com/attachments/1074969871080767549/1581886800895410286/a.mp4?ex=6b20be63&is=6b1f6ce3&hm=8a6fa5c696dd33fdf1723595d449ab518ae847353d84f5abd05e3f1f46d2f2e9&",
+            "url_hash": "e75e9f0e8e36fb69c26abf7b2c15cea981a8010d43d0e61f7fd7b438f70c006b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-14 04:13:24"
         },
         {
             "id": 276,
@@ -44352,6 +44506,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-08-18 12:58:26"
+        },
+        {
+            "id": 4539,
+            "url": "https://x.com/i2cjak/status/2132518101061112260",
+            "url_hash": "f6e13d037b73363782c72dfb5c0de123ee14459cd7e85bffa831fc1c9517330e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-15 01:39:19"
         },
         {
             "id": 1992,

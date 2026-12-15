@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 1098,
+    "num_of_entries": 1102,
     "files": [
         {
             "sha256": "00211cc0421bfe4462c2da7331bb1d78e4c86bc19f7816b048e4964d08ed6cf8",
@@ -3066,6 +3066,13 @@
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "last_update": "2026-01-13 15:20:29"
+        },
+        {
+            "sha256": "6bd2a6953bd42e9ac7e5d701e690327519ac9fb481770422fea18abc8d133479",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "last_update": "2026-12-14 04:53:33"
         },
         {
             "sha256": "6bd646a010feed44acf0d795be6b51b7f08671da28148b679b1fb0a44cdd3d22",
@@ -6848,6 +6855,13 @@
             "last_update": "2025-12-12 09:40:41"
         },
         {
+            "sha256": "e30a4d7d22e9b21123000db3de193a057290353957f364c4f520b7071ab67fab",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "last_update": "2026-12-14 03:27:10"
+        },
+        {
             "sha256": "e371cd37296f7fb5d8a49d6d110fcdc4da4c7b47932ddb8ef36b069d2aa2c00d",
             "times_seen": 1,
             "scan_result": "[DATA REDACTED]",
@@ -7177,6 +7191,13 @@
             "last_update": "2026-08-20 23:11:59"
         },
         {
+            "sha256": "eb3ab55b1cd21d32f8379220b1ce419a3a2a60ea6071feb8630176db0cdbe331",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "last_update": "2026-12-14 11:55:28"
+        },
+        {
             "sha256": "ec0bbf33d4b0db09c1fe4fc026646ed5d5214f107e03105a372f24e144e30137",
             "times_seen": 1,
             "scan_result": "[DATA REDACTED]",
@@ -7357,6 +7378,13 @@
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "last_update": "2026-03-06 05:20:19"
+        },
+        {
+            "sha256": "f331929d17498d7867c00f0d2f6bda96263b8347d76124628478e09df587c179",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "last_update": "2026-12-14 19:11:53"
         },
         {
             "sha256": "f42d0df32351d6a6013eed0023bd74b08d2987dd4086d2b002838eb45d0cc8be",

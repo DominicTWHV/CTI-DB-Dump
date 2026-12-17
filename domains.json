@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 385,
+    "num_of_entries": 386,
     "domains": [
         {
             "domain": "18650batterystore.com",
@@ -611,19 +611,19 @@
         },
         {
             "domain": "discord.com",
-            "times_seen": 59,
+            "times_seen": 60,
             "scan_result": "[DATA REDACTED]",
             "typing": "Chatting",
             "is_whitelisted": 1,
-            "last_update": "2026-11-21 05:18:38"
+            "last_update": "2026-12-15 16:05:02"
         },
         {
             "domain": "discordapp.com",
-            "times_seen": 1249,
+            "times_seen": 1265,
             "scan_result": "[DATA REDACTED]",
             "typing": "Chatting",
             "is_whitelisted": 1,
-            "last_update": "2026-12-15 00:27:51"
+            "last_update": "2026-12-16 21:50:44"
         },
         {
             "domain": "discordapp.net",
@@ -1547,11 +1547,11 @@
         },
         {
             "domain": "klipy.com",
-            "times_seen": 318,
+            "times_seen": 331,
             "scan_result": "[DATA REDACTED]",
             "typing": "Unknown",
             "is_whitelisted": 0,
-            "last_update": "2026-12-14 21:56:49"
+            "last_update": "2026-12-16 21:51:33"
         },
         {
             "domain": "kmart.com.au",
@@ -2267,11 +2267,11 @@
         },
         {
             "domain": "reddit.com",
-            "times_seen": 63,
+            "times_seen": 64,
             "scan_result": "[DATA REDACTED]",
             "typing": "Social Media",
             "is_whitelisted": 0,
-            "last_update": "2026-12-06 18:21:33"
+            "last_update": "2026-12-15 10:09:18"
         },
         {
             "domain": "renesas.com",
@@ -2770,6 +2770,14 @@
             "last_update": "2025-10-08 00:44:26"
         },
         {
+            "domain": "twhvyt.com",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "typing": "Unknown",
+            "is_whitelisted": 0,
+            "last_update": "2026-12-16 17:06:07"
+        },
+        {
             "domain": "twimg.com",
             "times_seen": 4,
             "scan_result": "[DATA REDACTED]",
@@ -3043,11 +3051,11 @@
         },
         {
             "domain": "youtu.be",
-            "times_seen": 241,
+            "times_seen": 244,
             "scan_result": "[DATA REDACTED]",
             "typing": "Entertainment",
             "is_whitelisted": 1,
-            "last_update": "2026-12-12 00:51:27"
+            "last_update": "2026-12-16 16:32:58"
         },
         {
             "domain": "youtube.com",

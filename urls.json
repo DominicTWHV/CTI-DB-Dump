@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4225,
+    "num_of_entries": 4243,
     "links": [
         {
             "id": 3653,
@@ -583,6 +583,17 @@
             "is_redirect": 0,
             "downstream_target": "https://fixupx.com/jackunheard/status/1996987152157048868",
             "last_update": "2025-12-06 00:41:04"
+        },
+        {
+            "id": 4567,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582804739521773578/ScreenRecording_10-06-2026_10-02-31_1.mov?ex=6b241548&is=6b22c3c8&hm=7630f52923e555353d88046c1790cbb04ae9c358642c07d0c74a081124868995&",
+            "url_hash": "036cdff2f5ba9d1f53f78bd268abe2c18645f1da0e6f90c9d9dc0a61a753d1d4",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 17:00:57"
         },
         {
             "id": 3919,
@@ -6283,6 +6294,17 @@
             "last_update": "2026-10-31 15:43:26"
         },
         {
+            "id": 4571,
+            "url": "https://klipy.com/gifs/yes-man-no-man",
+            "url_hash": "22b2068024cea3edd50b079505af44d45241244da7299bca15176401991be11b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/yes-man-no-man",
+            "last_update": "2026-12-16 21:52:34"
+        },
+        {
             "id": 2763,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1501326118987235502/IMG_6467.MP4?ex=69fbaa68&is=69fa58e8&hm=b7384e8e4e5ca5c4087f4961f9f7ec6742fdaa7a59ea95e95979413b66eed633&",
             "url_hash": "22be138bc2b569336ae85a725cac4505bffe203f817651e0335af8e849c5b6da",
@@ -6457,6 +6479,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-11 04:21:47"
+        },
+        {
+            "id": 4548,
+            "url": "https://youtu.be/DbZZD6J_AK0?is=bPdDU0nYQz-xVCfM",
+            "url_hash": "237fc10018c6dfb8170f3b75c4cfbeb9f0035e143d6e5545d1353135aba33023",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 10:00:55"
         },
         {
             "id": 46,
@@ -9702,6 +9735,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-08 16:45:56"
+        },
+        {
+            "id": 4556,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582795265939603466/IMG_8427.jpg?ex=6b240c76&is=6b22baf6&hm=74c6b9784cd5663ec3aee804dbe2ec1ebd3738be7412d055d94b5cde28c45214&",
+            "url_hash": "357ac8558f4a4c2450aec3a81d4ff234e105252401e483e0e88c1898f2335758",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:23:18"
         },
         {
             "id": 1581,
@@ -14247,6 +14291,17 @@
             "last_update": "2026-08-20 23:14:46"
         },
         {
+            "id": 4549,
+            "url": "https://klipy.com/gifs/choque-cadeira",
+            "url_hash": "4df852e702b0aa033e6eb2bdb3619c0b2e2b99ff7ffe7761ec0234ab41e9c069",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/choque-cadeira",
+            "last_update": "2026-12-16 10:27:04"
+        },
+        {
             "id": 2986,
             "url": "https://www.youtube.com/shorts/VqroYhuOYW0",
             "url_hash": "4e125c11d18674f64c95615712d93b9ab55be7660f6dadc793b858b8fd1dc6c5",
@@ -17921,6 +17976,17 @@
             "last_update": "2025-08-14 14:24:26"
         },
         {
+            "id": 4568,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582805083169751121/RPReplay_Final1717969672.mov?ex=6b24159a&is=6b22c41a&hm=28118cbee2403c7ff88354f7166a9e815848a77c589da33cb37814354b3f71d3&",
+            "url_hash": "641163209a5b9c6b3f8d51b71f9f9e5fc03498eeff7e6084611544c0d85a0bf2",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 17:02:19"
+        },
+        {
             "id": 1225,
             "url": "https://x.com/i2cjak/status/1995911317882835126?s=20",
             "url_hash": "641a1730aecead426b61f9307dca177f0b7028c640d773c1bfbc46fe29a929cd",
@@ -18328,6 +18394,17 @@
             "last_update": "2026-07-13 20:59:51"
         },
         {
+            "id": 4570,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582877664786513990/RPReplay_Final1701999351.mov?ex=6b245933&is=6b2307b3&hm=2a3398c08709efe45da68a547ac236f09e4994c94a642129e8287b839a195350&",
+            "url_hash": "65f84eba81e7320a797f6475dc83f9ac1b3784edd01dd79b239914a119751796",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 21:50:44"
+        },
+        {
             "id": 2647,
             "url": "https://tenor.com/view/ambatukam-war-stare-ambatukam-meme-black-man-on-a-war-instagram-gif-gif-14567292041942924261",
             "url_hash": "65fa17a526b74c3cbc6060c79e600a9c3cd9e4e10febb13aed8b3f3fda737d9f",
@@ -18480,6 +18557,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-02 14:54:08"
+        },
+        {
+            "id": 4561,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582798138941513861/RPReplay_Final1716858221.mov?ex=6b240f23&is=6b22bda3&hm=f593d64a0e1db2c5d36011b35d17be426f46c48f6cc79fe7b34d8520b1e6f1ca&",
+            "url_hash": "6738eed4ff2d8a9f3a49851a731b2eb77117826e2d49d7623f4aabc5e808bd88",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:34:44"
         },
         {
             "id": 4375,
@@ -19805,12 +19893,12 @@
             "id": 4471,
             "url": "https://klipy.com/gifs/sealyx-naked-gun",
             "url_hash": "6e5e9113fe4510b358eb01748f1610af9c9d2a2f6bdcd2c105352fd2a70413b6",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/sealyx-naked-gun",
-            "last_update": "2026-12-07 22:30:56"
+            "last_update": "2026-12-16 12:06:52"
         },
         {
             "id": 4466,
@@ -20570,6 +20658,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-10-15 21:51:50"
+        },
+        {
+            "id": 4565,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582804460407623881/IMG_1956.mov?ex=6b241506&is=6b22c386&hm=07299f125fb94d5b7808d3b277d17d67278ed40fb86d2b3f7020a1784100809c&",
+            "url_hash": "72f96cc2ae043eb0884a468cc2a729363fd52c1c829dd5798b510e62eb9418fc",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:59:51"
         },
         {
             "id": 3466,
@@ -25192,6 +25291,17 @@
             "last_update": "2025-10-05 08:50:30"
         },
         {
+            "id": 4559,
+            "url": "https://youtu.be/4EcgruWlXnQ",
+            "url_hash": "8d40e34aa16e4c587cac1a17e0f4f2ab4677efc0c8eff50d1813f73cab78b145",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:32:58"
+        },
+        {
             "id": 215,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1411843571438588064/VID-20250901-WA0001.mp4?ex=68b6214a&is=68b4cfca&hm=a91222bc06966d86d30adcfc318b28132560aa05c82ff3ca7868960173a783d8&",
             "url_hash": "8d4f40ad7ca659e9e98a04ab21d867c8bc3e1ecc4f24580debcfd0fc2a2d26b5",
@@ -27445,6 +27555,17 @@
             "is_redirect": 0,
             "downstream_target": "https://fixupx.com/CollinRugg/status/1975677470956528128",
             "last_update": "2025-10-08 01:45:00"
+        },
+        {
+            "id": 4550,
+            "url": "https://klipy.com/gifs/nvidia-jensen-huang",
+            "url_hash": "99ae519ae3ffc082c00998f7342618c57b4b3d10ba35521e69d024974c6ff909",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/nvidia-jensen-huang",
+            "last_update": "2026-12-16 11:56:15"
         },
         {
             "id": 3674,
@@ -29878,6 +29999,17 @@
             "last_update": "2025-11-20 19:29:57"
         },
         {
+            "id": 4566,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582804674652799046/IMG_8466.mov?ex=6b241539&is=6b22c3b9&hm=4a96ed424b2e4d4bac5abb050fdacb6a62cb3fb0853a8a65df6f005b10620a51&",
+            "url_hash": "a681c1a033236f8698344ee6918b1590e0e65e00aeccb37ed992411a70c71593",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 17:00:43"
+        },
+        {
             "id": 1432,
             "url": "https://fixupx.com/YamaYossy616/status/2008301823191642267?s=20",
             "url_hash": "a68e037fa98d60d4c44b7b0f326b214c7ed1dbb6aad60717010cf9a1fac10485",
@@ -30778,6 +30910,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-02 22:43:06"
+        },
+        {
+            "id": 4569,
+            "url": "https://files.twhvyt.com/api/shares/L5WHrxBZ/files/db6d8ed7-81d8-4ec9-9416-a2f6dee790d2?download=false",
+            "url_hash": "ab7c9281a5b22793860ea0b0cc9553a1a5ddb15d0f17b536015dc9dfe9e6f6ef",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Suspicious",
+            "is_redirect": 0,
+            "downstream_target": "https://files.twhvyt.com/api/shares/L5WHrxBZ/files/db6d8ed7-81d8-4ec9-9416-a2f6dee790d2?download=false",
+            "last_update": "2026-12-16 17:06:07"
         },
         {
             "id": 2376,
@@ -33695,6 +33838,17 @@
             "last_update": "2025-11-03 08:20:50"
         },
         {
+            "id": 4562,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582800332847710328/kohlscard.mov?ex=6b24112e&is=6b22bfae&hm=53639cfcafb1dc996899c8a08ca3f2371b2c49a2c7cfc25440449f5e68d11083&",
+            "url_hash": "bbc6bb1b5a0cf1cfff88b29b4ccc68276e1a5086bba037de8bf8ea8ca33f671b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:43:27"
+        },
+        {
             "id": 47,
             "url": "https://ngrok.com/",
             "url_hash": "bbc842f2d46c62717d28f26b87a26eb113070d07847eb3ac202abb875b2d5636",
@@ -36245,6 +36399,17 @@
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/119ykh-barry-1",
             "last_update": "2026-07-23 10:33:51"
+        },
+        {
+            "id": 4560,
+            "url": "https://youtu.be/QJnylFUsepw",
+            "url_hash": "cae618c9c09a76d59459558067da02c2b580f9c0f2490522cf5a0129c42b8bf4",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:32:59"
         },
         {
             "id": 1360,
@@ -40867,6 +41032,17 @@
             "last_update": "2025-11-21 15:43:16"
         },
         {
+            "id": 4558,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582796484254892172/RPReplay_Final1763948535.mov?ex=6b240d98&is=6b22bc18&hm=f69fe57114f2bd66fd2582387138951e37f903c0a4b17f13de49c49b4bed6e60&",
+            "url_hash": "e10ef8673fae81572dfb7990a86ead1821f83d9d8a88224e3bb896fe8a1f434b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:28:09"
+        },
+        {
             "id": 328,
             "url": "https://www.youtube.com/watch?v=BXkssRDS25s",
             "url_hash": "e11393afb2dda48cfa39acfe3567e49a008084eff481c55f840e2a8eb5e34d97",
@@ -41536,6 +41712,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-12-03 21:23:53"
+        },
+        {
+            "id": 4563,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582803899604008980/IMG_6362.mov?ex=6b241480&is=6b22c300&hm=979dfffa5736afe9d7858103a8598393e1c94957c4c413c666be9ac4f18e0663&",
+            "url_hash": "e652a1cff5493b738e551be60de9380dd80afab186bc1c1fe9e5e011b1c28242",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:57:37"
         },
         {
             "id": 2598,
@@ -42713,6 +42900,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-02-03 03:23:35"
+        },
+        {
+            "id": 4564,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1582804185907208373/IMG_4564.mov?ex=6b2414c5&is=6b22c345&hm=42db9d8ba9c52cff77452b114e7dc7adf13e19dc33b4104307acf48120dd1dbf&",
+            "url_hash": "ecfa214c093cb8c08249cdb96fc2cb73f5a1667822fb196ad0d6ff0177d3c9e5",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-16 16:58:47"
         },
         {
             "id": 1242,

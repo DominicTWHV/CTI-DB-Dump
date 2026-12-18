@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4243,
+    "num_of_entries": 4245,
     "links": [
         {
             "id": 3653,
@@ -33101,6 +33101,17 @@
             "last_update": "2025-11-10 09:25:26"
         },
         {
+            "id": 4573,
+            "url": "https://fixupx.com/DiabloSatOff/status/2133427660571238663",
+            "url_hash": "b7ff04af493903bf38d1e42c5e4d756225a43a89151988a6f8e9127df7470510",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 00:58:59"
+        },
+        {
             "id": 3354,
             "url": "https://klipy.com/gifs/youre-in-trouble-youre-screwed",
             "url_hash": "b810ec80d66893a23d85949c2b17bcab45d1e852d3373e56c920c483e7401162",
@@ -40469,6 +40480,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-04 09:20:36"
+        },
+        {
+            "id": 4572,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1583061995350130798/323edsad.mp4?ex=6b2504df&is=6b23b35f&hm=8f3cf65797f90fde30d9b5453d8d1b8ebe9e21f1a4831c82beba5781fc429c17&",
+            "url_hash": "ddf0224e2c9a5101ee4673a5fe52629184a6eca607467e0911b961623236ced9",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-17 10:03:12"
         },
         {
             "id": 4462,

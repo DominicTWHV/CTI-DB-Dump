@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4245,
+    "num_of_entries": 4256,
     "links": [
         {
             "id": 3653,
@@ -6000,12 +6000,12 @@
             "id": 4496,
             "url": "https://klipy.com/gifs/ishowspeed-laugh-2--k01KQCPNT2SND5QSSN3593H9RNH",
             "url_hash": "20b5aca0dc7da2cf6a2452b67921fa6a257da1f144cea8be628531ca38478493",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/ishowspeed-laugh-2--k01KQCPNT2SND5QSSN3593H9RNH",
-            "last_update": "2026-12-11 11:13:58"
+            "last_update": "2026-12-18 11:59:25"
         },
         {
             "id": 3460,
@@ -10606,6 +10606,17 @@
             "last_update": "2025-10-10 14:05:01"
         },
         {
+            "id": 4575,
+            "url": "https://youtu.be/LXYMa45krME",
+            "url_hash": "397e9ecc70a8dc88fbdd191369b27661f7d22d84b6d4b7a07aa887aae911bb17",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 14:56:27"
+        },
+        {
             "id": 4425,
             "url": "https://cdn.discordapp.com/attachments/1269550099042795626/1526186984941293668/attachment.gif",
             "url_hash": "398059fe696faee6974459b82db4f31fc89bcc191b575c26c6d508ee426ba45b",
@@ -13136,6 +13147,17 @@
             "last_update": "2026-11-13 01:18:07"
         },
         {
+            "id": 4583,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1583535307847106742/RDT_20261218_192119.mp4?ex=6b26bdae&is=6b256c2e&hm=a0b7c75ee5b671a8d1944d297d0dfa452be4410d6677cd1bee98efcf07658c52&",
+            "url_hash": "471e3f4f9f0109d19df7040bef55906dae8cbaf9f0b483a0245238af4eb80b2b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 17:23:58"
+        },
+        {
             "id": 2654,
             "url": "https://cdn.discordapp.com/attachments/1110925568100274186/1497070042100273292/7569388D-7B96-44DB-A144-331A5EE4F910.mov?ex=69ec2ea0&is=69eadd20&hm=94566b92a48ae41304e7b30e2c5de5e93b8e8c34a7b22ba98c26df76e672be0e&",
             "url_hash": "474cac835e99f982ea701b5b88b714e006abf60090ef810a5e647783536a1605",
@@ -13279,6 +13301,17 @@
             "last_update": "2026-01-27 20:55:38"
         },
         {
+            "id": 4580,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1583521212578140361/spiciest_memelord_v3.mov?ex=6b26b08d&is=6b255f0d&hm=8e068c394bce3e6e0e3a653d1e84c0ac44e71a5d2461237f8b9f11051ebc366b&",
+            "url_hash": "47c68bf8fcc6cca540e590924abdb3a0bf1124495dfd55135f18078f498c992c",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 16:27:58"
+        },
+        {
             "id": 88,
             "url": "https://tenor.com/view/no-miss-gif-3524058338517689971",
             "url_hash": "47c7fb6fa2415577d0e0eafe9af1a5eeec09c2b282dc42cde366de20b6b21eb0",
@@ -13343,6 +13376,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-30 21:00:49"
+        },
+        {
+            "id": 4579,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1583520601174183966/IMG_6104.mov?ex=6b26affb&is=6b255e7b&hm=0ca3a947fd779ca906e0a95285083c1fcf2c1dcb948161e33bc68478817cfadd&",
+            "url_hash": "48317395779b5d3dd657a3b5762664df50d987eb7980fac395c2915546cbf6e1",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 16:25:33"
         },
         {
             "id": 624,
@@ -16392,6 +16436,17 @@
             "last_update": "2026-07-24 00:50:17"
         },
         {
+            "id": 4581,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1583522153066799114/video_for_those_whose_day_is_of_birth.mov?ex=6b26b16d&is=6b255fed&hm=d1ea5a8a134a2fb067a23bddde8cbb9cdeb869c64933549a0ebed853577398a3&",
+            "url_hash": "5a011c02a3c1b42945a89c1f9b9e76c995114c86df2e91b02110078b10555ebd",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 16:31:43"
+        },
+        {
             "id": 1554,
             "url": "https://verify.ic6do.com/p76JV9_urgent_security_alert",
             "url_hash": "5a1086937f0478677db4a525d9a18394a702f6be1df1a31c7c60cf8b6acc0cba",
@@ -17699,6 +17754,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-11-08 15:49:07"
+        },
+        {
+            "id": 4584,
+            "url": "https://klipy.com/gifs/crash-out-strangle",
+            "url_hash": "620aecb2d9b343db827f0a4c287d9fa7989e0391956b4d35375ae75548780497",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/crash-out-strangle",
+            "last_update": "2026-12-19 01:49:31"
         },
         {
             "id": 674,
@@ -23091,6 +23157,17 @@
             "last_update": "2025-08-09 07:11:04"
         },
         {
+            "id": 4577,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1583515566193512448/IMG_6100.mov?ex=6b26ab4b&is=6b2559cb&hm=ff614b43a6cedc41d3706ff11eb829a4d9d0aa5448c7615654aa21cefc55bf2b&",
+            "url_hash": "8211d526624ac2556434fc72c22735f21ad696594a01e128f61a50f4b81c8b91",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 16:05:32"
+        },
+        {
             "id": 1607,
             "url": "https://tenor.com/view/cat-berg-cat-orange-cat-swimming-gif-25177582",
             "url_hash": "8212bd40654669f757931e29c3603540c4cbe47d14837587ea0e7ab3369bca4a",
@@ -24596,6 +24673,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-18 02:41:20"
+        },
+        {
+            "id": 4576,
+            "url": "https://www.lcsc.com/product-detail/C718838.html?s_z=n_q_t_SX1262&spm=wm.fly.bg.4.stp___wm.ssy.tc.0.tz&lcsc_vid=FgNdVFQFRANeVlVeFAddBAdQQ1FbVlwDQFdZAwVVEQQxVlNfQFdeXlZSRlNaUTsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slRVZYU1ReQE8GEwkK",
+            "url_hash": "89afbe877984e50ec77e4a480aa0e36d2ae02d0c088758f17f3a656b24b16e51",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 15:54:30"
         },
         {
             "id": 2322,
@@ -35414,12 +35502,12 @@
             "id": 4283,
             "url": "https://klipy.com/gifs/dick-emery-the-dick-emery-show",
             "url_hash": "c4a697115ab71b569b9a537df8b1c230d1106d716e3f8dbe406811716b386e4f",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/dick-emery-the-dick-emery-show",
-            "last_update": "2026-11-13 17:48:56"
+            "last_update": "2026-12-18 16:27:19"
         },
         {
             "id": 1613,
@@ -35948,6 +36036,17 @@
             "is_redirect": 1,
             "downstream_target": "https://m.youtube.com/shorts/6dRaiUue6i8",
             "last_update": "2025-08-13 16:59:28"
+        },
+        {
+            "id": 4582,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1583529145412092004/IMG_6101.mov?ex=6b26b7f0&is=6b256670&hm=c03d1d0f9646dcfb84f9b6b996df43caef905428bfaa68835dee7e88120bc08d&",
+            "url_hash": "c7401113afb26889bd6ac175d23000a14417550de2e53578b9d73b1851cb782b",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 16:59:29"
         },
         {
             "id": 2976,
@@ -39074,6 +39173,17 @@
             "last_update": "2025-08-21 04:41:38"
         },
         {
+            "id": 4578,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1583519762401726484/Niche_or_larp_meme_lROoq1WIlp0.mp4?ex=6b26af33&is=6b255db3&hm=a2b9164fbe8024ee4adfbdc96d38f6ca4c9e1a6fd3eb10ccca5855b3a4677874&",
+            "url_hash": "d69b8be88d48bd2a87fcfb9fed0f2d99b0e5207f4bde2abeffde39aa68948cb2",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 16:22:12"
+        },
+        {
             "id": 2940,
             "url": "https://scp-wiki.wikidot.com/scp-014-j?",
             "url_hash": "d6a572b26281f22ae5e36da994aa4eb6a48ebe477efb8a5557d74c3d50177a60",
@@ -40711,6 +40821,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-07-31 06:30:57"
+        },
+        {
+            "id": 4574,
+            "url": "https://www.lcsc.com/product-detail/C2764087.html?spm=wm.gwc.xh.0.cbm&lcsc_vid=FgNdVFQFRANeVlVeFAddBAdQQ1FbVlwDQFdZAwVVEQQxVlNfQFRXUlNSQFRaVDsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D",
+            "url_hash": "df445a2e4417ddc285d10996cee043dc531bb072a87e0ce090c8841bd9eac1c7",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-18 12:11:36"
         },
         {
             "id": 1849,

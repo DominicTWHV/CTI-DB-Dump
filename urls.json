@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4262,
+    "num_of_entries": 4276,
     "links": [
         {
             "id": 3653,
@@ -7482,6 +7482,17 @@
             "last_update": "2026-01-21 10:50:55"
         },
         {
+            "id": 4611,
+            "url": "https://youtu.be/bDTyTQatyIY",
+            "url_hash": "292487255fb3d0daddc8ad34d1bca0d2312b68c19b80fd900375480bb2d34218",
+            "times_seen": 2,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 15:53:59"
+        },
+        {
             "id": 4452,
             "url": "https://youtube.com/shorts/U63rVQ_1SzY?si=T0r4jstcVuTPb3xs",
             "url_hash": "29294235cc9f1d4c2a1133a4d33b753d7f9ffcb5bbb863009df903a5a4e9f7ed",
@@ -12597,6 +12608,17 @@
             "last_update": "2026-05-06 22:09:57"
         },
         {
+            "id": 4608,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1584214196068032553/1040178.mp4?ex=6b2935f1&is=6b27e471&hm=368e7cb2d27ba0ea6d13a1d6e0e4997d779b88df93f55cccb2d5c8b418186031&",
+            "url_hash": "442b1c18bbd8e4acb98d5d923303dc8b70e9f7f5a97a2d2709a9c604375f7f1e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 14:21:38"
+        },
+        {
             "id": 932,
             "url": "https://tenor.com/view/discord-gif-5727361848313473027",
             "url_hash": "443b0b780c79ea175a3c50d032eb83cef646ea5070dd3381b1c1767eae902ddc",
@@ -15039,6 +15061,17 @@
             "last_update": "2026-03-09 01:09:11"
         },
         {
+            "id": 4607,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1584208990622064873/Zero_grav_cat.mp4?ex=6b293118&is=6b27df98&hm=ef23075ea4e0f807c22e9dc7df42e65337132dc8fd91dff8d0523a011554b0a8&",
+            "url_hash": "51e96f2a621dc9a5dd7f72f8592c2b3a7390c4eb59253f75208723045a9db6c7",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 14:00:57"
+        },
+        {
             "id": 1711,
             "url": "https://cdn.discordapp.com/attachments/426116061415342080/1466164860185215158/999054.mp4?ex=697bbfee&is=697a6e6e&hm=b32f07504cc96851843f58b94d807bdf6d04458d0b98f3bc9aca6da2c08c905e&",
             "url_hash": "51ec6d6ec6808e026cf3a09abab8d3856aa99986732bc1a6911f1b148b52ff99",
@@ -16274,12 +16307,12 @@
             "id": 4464,
             "url": "https://tenor.com/view/todo-chiquito-todo-infladito-miren-un-capacitor-gif-14111935019037181089",
             "url_hash": "58bcd9e874517ffdf6ec48faba481b97c9c93964ae18f36744c8f417485c7ab6",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-12-07 10:49:48"
+            "last_update": "2026-12-20 21:29:57"
         },
         {
             "id": 219,
@@ -17759,12 +17792,12 @@
             "id": 4584,
             "url": "https://klipy.com/gifs/crash-out-strangle",
             "url_hash": "620aecb2d9b343db827f0a4c287d9fa7989e0391956b4d35375ae75548780497",
-            "times_seen": 2,
+            "times_seen": 3,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/crash-out-strangle",
-            "last_update": "2026-12-19 16:44:54"
+            "last_update": "2026-12-20 21:29:47"
         },
         {
             "id": 674,
@@ -20724,6 +20757,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-09-28 20:57:40"
+        },
+        {
+            "id": 4605,
+            "url": "https://tenor.com/view/chud-billions-must-smile-happiness-gif-3728339258625459883",
+            "url_hash": "72d485bdaf223df2dd05d1e3a4a482edbbaff25c9ca93199245d0466acb1a801",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 13:43:51"
         },
         {
             "id": 3595,
@@ -23991,6 +24035,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-02-25 15:58:19"
+        },
+        {
+            "id": 4602,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1584187446726230046/ScreenRecording_10-01-2026_19-50-25_1.mov?ex=6b291d08&is=6b27cb88&hm=f396e4b72fc5340af6de54d5258f8ae5b27ea7cac4848fd5ed445a513e1f30fa&",
+            "url_hash": "8646bcb0de621945e76b86dedb6c0ee055bcdf17fda9d4b561ef607b4e865e8e",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 12:35:20"
         },
         {
             "id": 1075,
@@ -29900,6 +29955,17 @@
             "last_update": "2026-11-05 13:52:41"
         },
         {
+            "id": 4604,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1584190907702452255/lamo.mov?ex=6b292041&is=6b27cec1&hm=7abc74642efe57af7aaec8b404ff36ef8e147f0ca2019cfdc2c353a5ea7a3bc3&",
+            "url_hash": "a4acb00ccf42239d5f44e8b4a234142dd5783b7d05668cbca317a0a776cb3ac1",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 12:49:06"
+        },
+        {
             "id": 2155,
             "url": "https://tenor.com/view/fake-news-point-trump-false-not-true-gif-17803737",
             "url_hash": "a4b4abfd1ad218a423ec543d3871093df5a454e8dfc2a3d7fe814e024629b9bf",
@@ -30195,6 +30261,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-02-08 14:50:04"
+        },
+        {
+            "id": 4609,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1584222095657672765/RDT_20261220_165215.mp4?ex=6b293d4d&is=6b27ebcd&hm=126cc53853ffe1d197c251771a757175ce1b0c4769496a2799e712707dec51a7&",
+            "url_hash": "a6e0dac7b38789c78ccbacb759aaa176b3a68834c8c9bb1289afc9da9da4a48f",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 14:53:02"
         },
         {
             "id": 4257,
@@ -34674,6 +34751,17 @@
             "last_update": "2026-05-15 02:30:54"
         },
         {
+            "id": 4610,
+            "url": "https://cdn.discordapp.com/attachments/1583826571364409445/1584225603970801918/VID_20261220_160623.mp4?ex=6b294091&is=6b27ef11&hm=72cfec05ea25b5ab3bfcc36bf058b487c5722f092c6ec4a492eedb1bcfcb6c65&",
+            "url_hash": "bf982edc3be5825ed5331920e01782e78fd696bba765ca2586eee3a51cb19298",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 15:06:58"
+        },
+        {
             "id": 233,
             "url": "https://tenor.com/view/boom-gif-14144727",
             "url_hash": "bf9dcc04f17d63a530033d3bba1187d4753cb69b6a09413025409d4490b7ba02",
@@ -35299,6 +35387,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-09 14:57:27"
+        },
+        {
+            "id": 4594,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1584101517751877652/go-35.mp4?ex=6b28cd01&is=6b277b81&hm=84c9863db44f764384f9f32dcffab1290e9028288071b3cfd6b4a7822be0a2f6&",
+            "url_hash": "c359a1b5a5f99e9c7f82acdfa1f7376622429e2b3c3d0dc08f3a699d3b9d4f61",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 06:53:53"
         },
         {
             "id": 252,
@@ -36302,6 +36401,17 @@
             "last_update": "2026-02-26 05:25:18"
         },
         {
+            "id": 4612,
+            "url": "https://a.aliexpress.com/_Ex9Eamq",
+            "url_hash": "c85645e4a79f6d365217687fdf931f993aa84d7ef757cdbe8aa29fbfe29bf2d9",
+            "times_seen": 2,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 18:16:40"
+        },
+        {
             "id": 3883,
             "url": "https://klipy.com/gifs/helms-deep-king-theodin",
             "url_hash": "c8816d405b6c335e94ef69a36c8b4900bb35cece0809cab1513c3f2ecb0b3428",
@@ -36377,6 +36487,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-12-02 14:12:50"
+        },
+        {
+            "id": 4592,
+            "url": "https://github.com/rosenrot00/OpenScope-2C23T",
+            "url_hash": "c9592d94ed085b714f8661d72e2a0dd2f5aee53b450aa7db763824da5c2bb8fd",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 05:02:38"
         },
         {
             "id": 565,
@@ -39118,6 +39239,17 @@
             "last_update": "2026-11-19 01:55:08"
         },
         {
+            "id": 4598,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1584186431117590558/IMG_4995.mov?ex=6b291c15&is=6b27ca95&hm=1b6e576381924323f18fefb276f6ad3336f6dc44f1365f06a2392eca1b980192&",
+            "url_hash": "d5ec04769a929498a3331d35e1a03eb16f3bbdf07203cd8186e083c415932fb0",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 12:31:18"
+        },
+        {
             "id": 23,
             "url": "https://en.wikipedia.org/wiki/Betavoltaic_device",
             "url_hash": "d5f34634a5e0a7a092fe42324bac2412de6bcfd536b93add7732c438b08c54ec",
@@ -41307,6 +41439,17 @@
             "last_update": "2026-11-13 11:01:50"
         },
         {
+            "id": 4606,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1584206614632857630/RDT_20261106_115624_11.mp4?ex=6b292ee2&is=6b27dd62&hm=c8dd35dcace708cd5eaa3307308905ec74c062ffa48a4690b1151290c245e820&",
+            "url_hash": "e1ac562aef20fb7c092ed0c981aeba019f6699662e266b238709b06ad7fb7d33",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 13:51:31"
+        },
+        {
             "id": 1725,
             "url": "https://all3dp.com/4/not-just-another-green-prusa-launches-skoda-green-filament-collaboration/",
             "url_hash": "e1bda575184a309f9c020350eea1c110480289dff4e409ba090e7c494e20356f",
@@ -41833,6 +41976,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-02-12 19:21:02"
+        },
+        {
+            "id": 4617,
+            "url": "https://www.youtube.com/watch?v=cX9HrnX602M",
+            "url_hash": "e5842791c550035e2c2e93ad2a7b28ef39b11619cd1d27efd01815234de5a1f8",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-20 21:29:34"
         },
         {
             "id": 2501,

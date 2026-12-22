@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4276,
+    "num_of_entries": 4282,
     "links": [
         {
             "id": 3653,
@@ -7326,6 +7326,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-21 07:06:32"
+        },
+        {
+            "id": 4622,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1584565789145563146/IMG_6214.mov?ex=6b2a7d63&is=6b292be3&hm=4b947aa81b09a741cbeb00038a251174863e41e46216789e4e5c469bc867bd7a&",
+            "url_hash": "2801fbc5edd9c23bed08dc49ad7d9c73fa74f9f219b62c2430b9ed3ef43df751",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-21 13:38:45"
         },
         {
             "id": 3095,
@@ -20506,6 +20517,17 @@
             "last_update": "2026-02-17 21:12:58"
         },
         {
+            "id": 4618,
+            "url": "https://www.kkinstagram.com/reel/DhKNLpcp-MR/",
+            "url_hash": "71501c97d3aa35842ee3216763a10e89bb5e60774d4b6fbd876ee2e1654ab2d3",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-21 08:08:34"
+        },
+        {
             "id": 3939,
             "url": "https://cdn.discordapp.com/attachments/1077234787447742565/1555598310948081825/A.mp4?ex=6ac11b52&is=6abfc9d2&hm=70928c51198d592613e8148dd8fd9f2b2907a8d123ef458da4bc261b6ff2dba3&",
             "url_hash": "71554f712f885f3dac05c66da5ae3132f1fdfb62349ad934264a60e593859911",
@@ -27736,12 +27758,12 @@
             "id": 4379,
             "url": "https://tenor.com/view/zero-two-thinking-think-hmm-anime-gif-25548409",
             "url_hash": "997016626c58a814a30c9406343a0663c8bd7a9f2d328c81cb2555067b28a18e",
-            "times_seen": 2,
+            "times_seen": 3,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-12-14 11:54:42"
+            "last_update": "2026-12-21 18:04:45"
         },
         {
             "id": 563,
@@ -30822,6 +30844,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-09-19 11:20:59"
+        },
+        {
+            "id": 4619,
+            "url": "https://cdn.discordapp.com/attachments/1583826571364409445/1584514661473329192/VID_20261221_111359.mp4?ex=6b2a4dc6&is=6b28fc46&hm=3ab939396969d6901b7afb3579dcbeb556745431aa2d1bd9bacc4f17df9db595&",
+            "url_hash": "aa0bdb2779837043b0b1a3642c834706c9584b3c9d65a383ec8021ce34f93301",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-21 10:15:35"
         },
         {
             "id": 980,
@@ -41483,6 +41516,17 @@
             "last_update": "2026-08-02 11:43:25"
         },
         {
+            "id": 4621,
+            "url": "https://www.youtube.com/watch?v=gLbNqabhKK0",
+            "url_hash": "e20d117979ed6d981ee295f49a597ef27d5f129049f06cbe45f9732b16dbc4c0",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-21 11:14:46"
+        },
+        {
             "id": 2511,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1491451550768304358/MelindaBrownDuncanBABY.mov?ex=69d7bdff&is=69d66c7f&hm=913513da525527a87930c220df49475a47803b2806e3e420c34330a7c9012c88&",
             "url_hash": "e21415210811c34347888fcffc99bd24187cfe35e31af3a55f411e3c71b0b4fa",
@@ -44409,6 +44453,17 @@
             "last_update": "2026-03-09 23:39:21"
         },
         {
+            "id": 4624,
+            "url": "https://www.youtube.com/watch?v=GYotAHX1H3o",
+            "url_hash": "f232608c7514e5b68e386f93c8e42a07263d14eb338c3440c008ea6382b1d5ad",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-21 14:58:59"
+        },
+        {
             "id": 2524,
             "url": "https://tenor.com/view/colon-three-kitty-crumb-cuptoat-heavy-gif-15723533476185307497",
             "url_hash": "f23e8772fe95cd1cf91682ab40dff90e4e662669c865a7bf22f5b611c3113c7c",
@@ -45452,6 +45507,17 @@
             "is_redirect": 0,
             "downstream_target": "https://fixupx.com/libsoftiktok/status/2030696370907062597",
             "last_update": "2026-03-08 19:15:29"
+        },
+        {
+            "id": 4620,
+            "url": "https://cdn.discordapp.com/attachments/756259839310561283/1583854153061502996/RDT_20261219_1530412971073329254111821.gif",
+            "url_hash": "f8371f47d6ab2fd5576cfc2e21254f2ff1719541f6025497789459d5e2ae4f98",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-21 11:09:18"
         },
         {
             "id": 3696,

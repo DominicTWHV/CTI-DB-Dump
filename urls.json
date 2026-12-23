@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4282,
+    "num_of_entries": 4287,
     "links": [
         {
             "id": 3653,
@@ -5181,6 +5181,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-09-15 05:42:24"
+        },
+        {
+            "id": 4626,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1584832023615242280/fe984c63187241fc.mp4?ex=6b2b7557&is=6b2a23d7&hm=afa982b6682cb82fd495ab160da5a4633ba0f1dd36e877613efc8ab8053691f9&",
+            "url_hash": "1c04571a6675f89ee01e43fff6dd3b94eebab6c2cdf064ae88cc4d86920f9c22",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-22 07:16:40"
         },
         {
             "id": 61,
@@ -10507,6 +10518,17 @@
             "last_update": "2025-08-20 21:16:40"
         },
         {
+            "id": 4627,
+            "url": "https://fixupx.com/SadcatPF/status/2135238132778037485||",
+            "url_hash": "38cf85575a1fae6e5ffeaad014e52e299be1614f20349e00ab5e0ba14b540b5a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-22 10:26:11"
+        },
+        {
             "id": 790,
             "url": "https://cdn.discordapp.com/attachments/1077231960381984889/1430916608229904455/Princess_Is_Rescued-Ending_Demo_REMASTER.mp4?ex=68fb8470&is=68fa32f0&hm=0cbfc6630502ad00d733bb4fd1fda6d2cc1073130baf54071b31303cdbab6c4e&",
             "url_hash": "38ef1e294f91440d7533e33711dd6205ecc66f24ed9d93afb97dfec6b6d07895",
@@ -11682,6 +11704,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-07-20 16:59:54"
+        },
+        {
+            "id": 4625,
+            "url": "https://cdn.discordapp.com/attachments/1160679483943174205/1584788011160174705/RPReplay_Final1653719359.mov?ex=6b2b4c59&is=6b29fad9&hm=cb74d5896f74086340051ab6246537b204f3f4b839fa83f8b77f77e4b0066653&",
+            "url_hash": "3f224c34fedd12b4365b43f083bbe56d0752ea8d285ee1f1ff6b06e9a982c68a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-22 04:21:46"
         },
         {
             "id": 1072,
@@ -17283,6 +17316,17 @@
             "last_update": "2026-01-15 00:56:29"
         },
         {
+            "id": 4629,
+            "url": "https://klipy.com/gifs/yeyeskies-midnight-the-cat",
+            "url_hash": "5f3ebd0f564d16399bf41bfe3f656d97201ef17bd82609b764ff1368e5662f3f",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/yeyeskies-midnight-the-cat",
+            "last_update": "2026-12-22 15:00:19"
+        },
+        {
             "id": 1671,
             "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1465100272618442845/esp_explode.mov?ex=6977e075&is=69768ef5&hm=f55e5fac257c8e5ac0df5c85e9bd682dfe2a33cb71e89f95f443e9171775272a&",
             "url_hash": "5f3f5cc3bc5e38b4172dc3278ed77183f5b04f60589eeb454a64dc9a9fe7e08c",
@@ -21428,6 +21472,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-08 13:43:00"
+        },
+        {
+            "id": 4630,
+            "url": "https://klipy.com/gifs/christmas-grinch-12",
+            "url_hash": "763e9ea637916630ceaa47e941fa318dc337b88b4a7666a36c032b0613d7a359",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/christmas-grinch-12",
+            "last_update": "2026-12-22 15:23:27"
         },
         {
             "id": 874,

@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4287,
+    "num_of_entries": 4293,
     "links": [
         {
             "id": 3653,
@@ -13972,6 +13972,17 @@
             "last_update": "2026-10-28 01:18:21"
         },
         {
+            "id": 4633,
+            "url": "https://youtu.be/rHAdEt8MTyc",
+            "url_hash": "4aa3c2f389ff067a02b3f62a85588575becde45c4bfc32f96802d12213c43e5a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-23 17:10:21"
+        },
+        {
             "id": 1040,
             "url": "https://www.falstad.com/circuit/circuitjs.html",
             "url_hash": "4aa4c090d618712922326f3b4ed030913452acd50e8db771af2c09bc89e9f768",
@@ -20253,6 +20264,17 @@
             "last_update": "2026-06-01 14:06:14"
         },
         {
+            "id": 4631,
+            "url": "https://youtube.com/shorts/xwVA5AN6DgA",
+            "url_hash": "6f46496f6caa07e03688fae54b7cc9928ae05d8011096b2508d6defeafb94c13",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-23 03:14:09"
+        },
+        {
             "id": 76,
             "url": "https://cdn.discordapp.com/attachments/1101586623206019223/1406413174583988385/AQMBwHLIL_RMMVkUQxHnb70SxVxupKMu8A09SSwJGv1XWPQH6omq_pUZFF6JlRwDUKjfA0CLE1V_Jtids6QDKfR4O7hEL1ahk0OFEntYRXHbvA.mp4?ex=68a25fd6&is=68a10e56&hm=1030190766745e30678f1122aacd205c6e182be814c445684e644912fdfadb13&",
             "url_hash": "6f4eeb26a0a948eefbe3a34df172357e85bb866f3a67e5724e3f3db0de36e038",
@@ -21472,6 +21494,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-08 13:43:00"
+        },
+        {
+            "id": 4632,
+            "url": "https://youtube.com/shorts/RGKhyVHakO4",
+            "url_hash": "76308c18c0a4ca47921018072f4eb2e1d31b3fd715ff8a40bb6a02fd3dfde5de",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-23 09:21:28"
         },
         {
             "id": 4630,
@@ -30087,6 +30120,17 @@
             "last_update": "2026-07-16 00:38:46"
         },
         {
+            "id": 4634,
+            "url": "https://klipy.com/gifs/200percent-mad-heavy",
+            "url_hash": "a5078e9761e2f93ab9ebcb58e948e798db7853da08cd87759a5c8602d18547a5",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/200percent-mad-heavy",
+            "last_update": "2026-12-23 17:21:31"
+        },
+        {
             "id": 2888,
             "url": "https://tenor.com/view/top-gear-jeremy-clarkson-great-like-thumbs-up-gif-14001120",
             "url_hash": "a5158b69a27ba8a35a875b2c1e5ebcf87dcf3aba5b1f1ecaadf209f96cfc93c0",
@@ -32868,6 +32912,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-25 22:30:36"
+        },
+        {
+            "id": 4635,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1585354463848177775/Seal_Babble.mov?ex=6b2d5be6&is=6b2c0a66&hm=adba35413bcd34996d0437772ebcdd37ea2345c1abc6e9247fb9dc6ca60c6aa6&",
+            "url_hash": "b42301c9d69500dab87e6b1227294200d0731b5704fe5ab5c5bf642b4df7709f",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-23 17:52:39"
         },
         {
             "id": 1864,
@@ -36456,6 +36511,17 @@
             "last_update": "2025-10-17 15:21:06"
         },
         {
+            "id": 4636,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1585354601375334440/Seal_Babble.mov?ex=6b2d5c07&is=6b2c0a87&hm=45d64dc6ae3cee3d285234599d9d20cc07496e8e41732f384db3177661753a8e&",
+            "url_hash": "c81602c35fc268eda966c041c785b9ee63aca1a3efa2c264a649b16bab020645",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-23 17:53:12"
+        },
+        {
             "id": 2240,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1483131582641602641/How-many-ports-do-you-want-Which-part-of-ALL-OF-THEM-was-unclear-1772744309243.mp4?ex=69b9796c&is=69b827ec&hm=31c73d95678cb4c52b85492658dd2bbf0792625401c88d4db81bdeed61122111&",
             "url_hash": "c830c0fca9618d22857e2f9a4cac6e4c3ada3ce5d6691eb1830ae5d2550cd7c2",
@@ -39363,12 +39429,12 @@
             "id": 4249,
             "url": "https://klipy.com/gifs/trump-china-5",
             "url_hash": "d62c601d8671f4d3019cd4ab19a3bd630a76ff808dc29f1fa4e367bb6ebc7ef8",
-            "times_seen": 1,
+            "times_seen": 2,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/trump-china-5",
-            "last_update": "2026-11-07 20:49:25"
+            "last_update": "2026-12-23 12:01:51"
         },
         {
             "id": 3094,

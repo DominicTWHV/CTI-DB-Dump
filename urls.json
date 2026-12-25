@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4293,
+    "num_of_entries": 4298,
     "links": [
         {
             "id": 3653,
@@ -1826,6 +1826,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-19 02:59:18"
+        },
+        {
+            "id": 4643,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1585716487602311320/RDT_20261224_195046.mp4?ex=6b2ead0f&is=6b2d5b8f&hm=4c7779704134ca607cecc2db8545c72c46e5b3c78a023dbf39aecf81680453e3&",
+            "url_hash": "0a3f236ee8222d588ecb56c3c3cdee59c031311fae6c7fc363cb7a13f6d3b7dc",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-24 17:51:12"
         },
         {
             "id": 3918,
@@ -20726,6 +20737,17 @@
             "last_update": "2026-02-08 15:26:09"
         },
         {
+            "id": 4637,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1585487580588417134/ScreenRecording_12-23-2026_20-32-32_1.mov?ex=6b2dd7e0&is=6b2c8660&hm=0022224ced2ecbe2d4ea8ada302614e95f3938b5703d19d3b03211ea6cb4de04&",
+            "url_hash": "71fa10ee855e6e7a05c1f89a7c471b6df7b59797b0468bcf327f8db7cffe5e7a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-24 02:41:37"
+        },
+        {
             "id": 1574,
             "url": "https://fixupx.com/elkelk/status/2012212571374317789?s=20",
             "url_hash": "7205d80ef67194204ed1e9cf66740e24604a7e84900989ddba85f7fdda6ca01d",
@@ -24838,6 +24860,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-11-25 01:09:11"
+        },
+        {
+            "id": 4644,
+            "url": "https://www.youtube.com/watch?v=UmIt3ZSWkMk&t=28s",
+            "url_hash": "89628af94b1030e9420aba98876030c9549c0fe1bbfadadf567cf694ff22d118",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-24 20:14:47"
         },
         {
             "id": 984,
@@ -37713,12 +37746,12 @@
             "id": 4538,
             "url": "https://cdn.discordapp.com/attachments/598937564312895520/864191488169476106/higo.png?size=50&quality=lossless",
             "url_hash": "ce6d73e26e5d9cf4e17b48764301a171b30778feee059bafda6eb882c7ccc838",
-            "times_seen": 3,
+            "times_seen": 4,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-12-15 14:51:31"
+            "last_update": "2026-12-24 14:20:56"
         },
         {
             "id": 1765,
@@ -38918,6 +38951,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-04-01 23:48:48"
+        },
+        {
+            "id": 4638,
+            "url": "https://fixupx.com/PerfectlyWeird/status/2135765880264871955",
+            "url_hash": "d3c5d962b710c29eaef415889af9553e50608cbe12d6a14667062728593a6efa",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-24 04:13:58"
         },
         {
             "id": 2008,
@@ -44737,6 +44781,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-19 17:01:02"
+        },
+        {
+            "id": 4639,
+            "url": "https://cdn.discordapp.com/attachments/1178949263359754283/1585584014041944124/YouCut_20261224_101109945.mp4?ex=6b2e31af&is=6b2ce02f&hm=f23412a9449588b1a50e7868fe279a74b8040cd5c03688904fe8f9b46782c865&",
+            "url_hash": "f361a41c7c296914fdbe2ba2826bc274102e9388c4c4be5128245785ffaeff9c",
+            "times_seen": 2,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-24 09:19:20"
         },
         {
             "id": 856,

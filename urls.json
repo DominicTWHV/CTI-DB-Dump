@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4298,
+    "num_of_entries": 4302,
     "links": [
         {
             "id": 3653,
@@ -6732,6 +6732,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-12-14 05:26:22"
+        },
+        {
+            "id": 4647,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1585941211997409320/VID-20261225-WA0007.mp4?ex=6b2f7e5a&is=6b2e2cda&hm=00ef16948b2b85a93fdcafc847419b79438c71b0db1ac7960bcbdaa00cdd5edc&",
+            "url_hash": "2477e09823f7b29341351c6a56600e0039f79051dcaaffd846e6928730888dd6",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-25 08:44:11"
         },
         {
             "id": 1050,
@@ -20724,6 +20735,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-09-10 14:14:07"
+        },
+        {
+            "id": 4649,
+            "url": "https://fixupx.com/Rukuon_dayoooo/status/2136517227780485247",
+            "url_hash": "71df888a172708ee59c88377c0b7cf9ab6ce4d7f558db6ce23507e8e6b60dc7a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-25 23:35:47"
         },
         {
             "id": 1837,
@@ -35862,6 +35884,17 @@
             "last_update": "2025-10-10 19:45:26"
         },
         {
+            "id": 4648,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1586087197415833782/IMG_6413.mov?ex=6b30064f&is=6b2eb4cf&hm=f8f3c953f0eb405f79c7cbc064e45f154df7a4f528c494214f2cfccbb5819e88&",
+            "url_hash": "c4c223f99b8691c8463a7c7ba62ac1cd93465f2fa900f6c9ebf855ade68597b7",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-25 18:24:17"
+        },
+        {
             "id": 819,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1431964018679218378/ScreenRecording_11-30-2024_10-29-58_1.mov?ex=68ff53ea&is=68fe026a&hm=44ac7d5042423d5bfcb4c3ee9b71349230fb51482ae97397d1c4ba39377e0304&",
             "url_hash": "c4d1088645b5b5f97013bb82cc5a6dbba4b5021dcb56c166394f928b2bf82f86",
@@ -43901,6 +43934,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-10-31 15:35:59"
+        },
+        {
+            "id": 4645,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1585905442146615376/ScreenRecording_09-21-2026_08-30-34_1.mov?ex=6b2f5d0a&is=6b2e0b8a&hm=00c1af8f5c1115b4f740a0d63c3220707579e04b208f761617f61d1747635968&",
+            "url_hash": "ef20fa7e8fa9ec0acdbead813ba4b0b1dac4f7406e186df6c2cab2a7ca751144",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-25 06:22:04"
         },
         {
             "id": 2249,

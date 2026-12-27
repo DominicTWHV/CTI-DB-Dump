@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4302,
+    "num_of_entries": 4308,
     "links": [
         {
             "id": 3653,
@@ -99,6 +99,17 @@
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/starwars-obi-wan",
             "last_update": "2026-12-15 18:08:18"
+        },
+        {
+            "id": 4657,
+            "url": "https://tenor.com/view/homer-simpson-angry-what-the-simpsons-gif-14161178",
+            "url_hash": "0071ff470db328f78cf9470f9570dd4e8f81923837f2dccde20405e1ad3768dd",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-26 23:36:58"
         },
         {
             "id": 691,
@@ -5489,6 +5500,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-11 19:49:55"
+        },
+        {
+            "id": 4653,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1586401128088870912/IMG_6433.mov?ex=6b312aae&is=6b2fd92e&hm=9b609e5d6d8f99e1a8e6fe2e7a0186a24b496cce4d44e195f6bf4a6f66a457bf&",
+            "url_hash": "1db9b60b8f582bba729d4530cfb26399383064e75ee7e20334cf19ab789470b4",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-26 15:11:44"
         },
         {
             "id": 2169,
@@ -16304,6 +16326,17 @@
             "last_update": "2026-07-22 19:27:20"
         },
         {
+            "id": 4652,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1586388039045873766/1043549.mp4?ex=6b311e7e&is=6b2fccfe&hm=338d8b2f881a41073278124e75de8a82f6a99a85a9ab8201b49083967f71dc51&",
+            "url_hash": "5889bd11528d54c1156fc3d2d94d72a6f9666719afd6769e21d106c11b27f5c8",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-26 14:19:42"
+        },
+        {
             "id": 1688,
             "url": "https://tenor.com/view/gigachad-chad-gif-20773266",
             "url_hash": "589142f9e514d88c5822c4e1185d73e16ef9692b32f3c3608eb6080693ad4642",
@@ -24299,6 +24332,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-09-12 00:19:22"
+        },
+        {
+            "id": 4655,
+            "url": "https://cdn.discordapp.com/attachments/1074969871080767549/1586428059584565289/VID_20261222_154629716.mp4?ex=6b3143c3&is=6b2ff243&hm=55093f914867c6fb1f82f272ca65f8d468060cc0b69cf497a054a67b9726018e&",
+            "url_hash": "86e171e995f6f26c8469c3db25eaf7ddfb81d4a77da237ff7f9be51ca7948919",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-26 16:58:45"
         },
         {
             "id": 1697,
@@ -39382,6 +39426,17 @@
             "last_update": "2025-10-08 16:54:41"
         },
         {
+            "id": 4651,
+            "url": "https://github.com/jpcurti/ender3-v3-se-klipper-with-display/",
+            "url_hash": "d54c7c7c8acf511fa7beb58d505522ef8914b41286fc50a5dd541c40921c5ec4",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-26 07:33:28"
+        },
+        {
             "id": 1189,
             "url": "https://fixupx.com/Xpert_things/status/1994483115172229224",
             "url_hash": "d557347019dd8e7eeb01e23b62e79af26e7350db24f54cfbc1af14ad36720e16",
@@ -43747,6 +43802,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-10-08 13:40:15"
+        },
+        {
+            "id": 4650,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1586268434528739440/AQNnEIDQDa1wxMbBphOwjhI3uofTZ8UHDoRP2VYDpGsOlGY-caEiT08b_THCnBXWWlazv1w45QoSnNGx16m6yxxB6dJdZdNPJ1aARX4.mp4?ex=6b30af1a&is=6b2f5d9a&hm=677a311b742a17d950031fb0b393e6c9d372d1256c5272ad2a02d9ed8d26764d&",
+            "url_hash": "ee1e076052f03fab6bea0b4e1c0b8ec9f084d73852d0d23ca571758de58e185a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-26 06:24:26"
         },
         {
             "id": 2665,

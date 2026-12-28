@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4308,
+    "num_of_entries": 4312,
     "links": [
         {
             "id": 3653,
@@ -3707,6 +3707,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-04 22:03:50"
+        },
+        {
+            "id": 4658,
+            "url": "https://youtube.com/shorts/hH0zBOMrJyk?is=Hzuh8SyYIjmBCohY",
+            "url_hash": "13cb288f48e507ed36f7b10b537c804843c99f2232907e42eeb19f12485f8609",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-27 06:42:18"
         },
         {
             "id": 861,
@@ -8833,6 +8844,17 @@
             "is_redirect": 0,
             "downstream_target": "https://jlcpcb.com/impedance",
             "last_update": "2025-10-10 05:16:50"
+        },
+        {
+            "id": 4661,
+            "url": "https://youtu.be/fdU69OTWTj0",
+            "url_hash": "30fe5bfc7fbc81d113cf7a40c54bb6f14ef3518d0bb0f35854695fb5e136e889",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-27 16:13:33"
         },
         {
             "id": 2409,
@@ -20847,6 +20869,17 @@
             "last_update": "2026-11-14 02:26:04"
         },
         {
+            "id": 4659,
+            "url": "https://youtube.com/shorts/MnkBH-s7fec",
+            "url_hash": "7267a4a2946b3809e256108d8c5cdd47d16484819e340708046149ca1ceb034a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-27 10:34:46"
+        },
+        {
             "id": 374,
             "url": "https://fixupx.com/Viralvid_89/status/1968769737908699487",
             "url_hash": "7277e29caeab0b1201e9951f0fd81c22c1e3996c8e8fbbb9a80cca02d62c2a11",
@@ -25311,6 +25344,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-01-31 16:45:32"
+        },
+        {
+            "id": 4660,
+            "url": "https://youtu.be/I4YOd2NUWJc",
+            "url_hash": "8b42cbf685b6d5b592d5b3149b3e989c8b159bcacc7b4db1b5de39a738443d53",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-27 16:12:59"
         },
         {
             "id": 552,

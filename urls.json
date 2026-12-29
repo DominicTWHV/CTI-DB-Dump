@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4312,
+    "num_of_entries": 4317,
     "links": [
         {
             "id": 3653,
@@ -7031,6 +7031,17 @@
             "last_update": "2026-05-30 08:37:24"
         },
         {
+            "id": 4665,
+            "url": "https://github.com/ranaumarnadeem/verilox",
+            "url_hash": "261336affc520f1344fea56d3ba61efd34b56a05196461e18e487165e1ec9583",
+            "times_seen": 2,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-28 07:14:23"
+        },
+        {
             "id": 3955,
             "url": "https://cdn.discordapp.com/attachments/1142522071495233636/1436323066497073192/caption.gif",
             "url_hash": "261d603935d55a941585ed5a243a886ee61f3a53cfbe413fe0b64fdac55a3aea",
@@ -11396,6 +11407,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-11-16 09:34:10"
+        },
+        {
+            "id": 4672,
+            "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1587192275828744342/1000038927.mp4?ex=6b340b7f&is=6b32b9ff&hm=62f1fb5a689a177faec2f6eed27c5dc867cdec6a73ba2ce692c7dc933ff50007&",
+            "url_hash": "3d0f285759c6448792a81af0b17420bbc65f6176dfe7e737ddc53b327f680494",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-28 19:35:27"
         },
         {
             "id": 2399,
@@ -16439,12 +16461,12 @@
             "id": 4464,
             "url": "https://tenor.com/view/todo-chiquito-todo-infladito-miren-un-capacitor-gif-14111935019037181089",
             "url_hash": "58bcd9e874517ffdf6ec48faba481b97c9c93964ae18f36744c8f417485c7ab6",
-            "times_seen": 2,
+            "times_seen": 3,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
-            "last_update": "2026-12-20 21:29:57"
+            "last_update": "2026-12-28 13:58:27"
         },
         {
             "id": 219,
@@ -21488,12 +21510,12 @@
             "id": 4241,
             "url": "https://klipy.com/gifs/kyaru-princess-connect-2",
             "url_hash": "755b9fa897c349c2c0dcef3c074fb737263bb2ae943b8e014cb2bf24cc366c2f",
-            "times_seen": 2,
+            "times_seen": 3,
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "is_redirect": 0,
             "downstream_target": "https://klipy.com/gifs/kyaru-princess-connect-2",
-            "last_update": "2026-11-16 16:41:55"
+            "last_update": "2026-12-28 13:15:45"
         },
         {
             "id": 1275,
@@ -22286,6 +22308,17 @@
             "is_redirect": 0,
             "downstream_target": "https://www.reddit.com/r/singularity/comments/1enqk04/how_many_rs_in_strawberry_why_is_this_a_very/",
             "last_update": "2026-05-21 14:23:15"
+        },
+        {
+            "id": 4674,
+            "url": "https://fixupx.com/luauregistry/status/2137445878873084402",
+            "url_hash": "7b3598ca1bc814c36344d4e0248a9fa66f7b2f0fcf34ee7a877ed7cbfc097188",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-29 00:52:25"
         },
         {
             "id": 2332,
@@ -33517,6 +33550,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-12 10:07:43"
+        },
+        {
+            "id": 4669,
+            "url": "https://cdn.discordapp.com/attachments/706256626226692121/1586064411272155308/daea3ea3-0e5f-4857-a219-e4cc24dc759a.gif",
+            "url_hash": "b75a2ce714cef19ce89c0eadfc836ed93bced5326ef422de512ba05ea812f3cc",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-28 13:57:08"
         },
         {
             "id": 4269,
@@ -47124,6 +47168,17 @@
             "is_redirect": 0,
             "downstream_target": "https://www.reddit.com/r/PLC/comments/1c7019g/how_does_bachmann_plc_work_and_can_be/",
             "last_update": "2026-05-18 14:45:55"
+        },
+        {
+            "id": 4667,
+            "url": "https://www.youtube.com/shorts/OjTEGIl--rE",
+            "url_hash": "fe223853f096b33e7673f81002ba45232ccd0b2f884a58e66fccc5dddf608b23",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-28 07:58:44"
         },
         {
             "id": 3576,

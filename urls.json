@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4317,
+    "num_of_entries": 4319,
     "links": [
         {
             "id": 3653,
@@ -1155,6 +1155,17 @@
             "is_redirect": 0,
             "downstream_target": "https://www.tiktok.com/@americanfreedomdefenders/video/7535919918068387086",
             "last_update": "2025-08-11 04:54:45"
+        },
+        {
+            "id": 4677,
+            "url": "https://www.youtube.com/watch?v=wFEOe4fvA44",
+            "url_hash": "06822db5d8a85d3e043d4d066dd492a79ba9770ac4c824907d69931ea838ad7f",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-29 19:59:10"
         },
         {
             "id": 2754,
@@ -33077,6 +33088,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-05-31 22:02:55"
+        },
+        {
+            "id": 4676,
+            "url": "https://youtube.com/shorts/ZVtIfdz_dYQ",
+            "url_hash": "b406e921b00d994aadb7eb44dfcb430036e87de4bf89db93c18a508261c4c158",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-29 17:15:50"
         },
         {
             "id": 3584,

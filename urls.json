@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4319,
+    "num_of_entries": 4330,
     "links": [
         {
             "id": 3653,
@@ -2530,6 +2530,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-18 02:31:14"
+        },
+        {
+            "id": 4689,
+            "url": "https://klipy.com/gifs/where-cuba",
+            "url_hash": "0dc4fcb64bfbb3a6d19844da4bf2cbf19f106db1b878c8acdad3b9d390d06ef8",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/where-cuba",
+            "last_update": "2026-12-30 20:49:38"
         },
         {
             "id": 1389,
@@ -9374,6 +9385,17 @@
             "last_update": "2026-11-27 07:17:54"
         },
         {
+            "id": 4678,
+            "url": "https://klipy.com/gifs/cyberpunk-edgerunners",
+            "url_hash": "3356ab045e689c8e9010bddb03f4981ef204c4274f0ad1eb5d5692cc50938856",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/cyberpunk-edgerunners",
+            "last_update": "2026-12-30 04:55:45"
+        },
+        {
             "id": 3433,
             "url": "https://klipy.com/gifs/juegos-zuma-deluxe",
             "url_hash": "3361a0c41764bff451442c9601f99d3af76c2f9f6840010951cdf0576ff6e2f0",
@@ -12144,6 +12166,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-31 12:53:24"
+        },
+        {
+            "id": 4685,
+            "url": "https://media1.tenor.com/m/NWqcuHd06NgAAAAC/suspicious-eyes-serious.gif",
+            "url_hash": "4121b8ad94105df6cc07ae69b8f707688ddbc5ac785927fb6473c499b93500f3",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-30 18:24:51"
         },
         {
             "id": 1173,
@@ -19857,6 +19890,17 @@
             "last_update": "2026-02-15 22:27:16"
         },
         {
+            "id": 4679,
+            "url": "https://tenor.com/view/hikikomari-neet-vampire-princess-terakomari-villhaze-yelling-gif-12350691408260231916",
+            "url_hash": "6cb5de16da59c5ae95675391a2334bb01ca11ba1f84cbb3be73ec77cc12f89a3",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-30 18:11:34"
+        },
+        {
             "id": 4404,
             "url": "https://klipy.com/gifs/weve-got-to-have-money-electronic-arts",
             "url_hash": "6cd04055b1818f917b43f4283f4ce1b9fc509eaa0537dd49bdbe887c2995f158",
@@ -22044,6 +22088,17 @@
             "is_redirect": 0,
             "downstream_target": "https://opulencedeveloper.com",
             "last_update": "2025-09-14 13:11:04"
+        },
+        {
+            "id": 4681,
+            "url": "https://cdn.discordapp.com/attachments/900499908115693621/1587897001968668682/KY7IGNQ-de8H4lPwTGyNAk5AGdQtJs9EmxlE2B4tQTeQIkwho-NEgZcvLTCkx9b6J1I46uVkzMq4q5E7egkKiHnFIhngTY2KzrDkRHNMR0DV0byxqmAOLorkff7TOlyoJUTcGiSTg9GT-N45hsUCbqktRpyTNcBXtYEY9xppZvHNG-7mcEHw5noTsOZIYYj7.png?ex=6b369bd2&is=6b354a52&hm=2012499ce95f9f4fa3951d61ae9121dff22bb60e8be15005d8531f765cc61e04&",
+            "url_hash": "79c42607bc44a89208520398286f540877f499d9cb5cbb2bc69624bdf8cc5957",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-30 18:15:47"
         },
         {
             "id": 1093,
@@ -25443,6 +25498,17 @@
             "is_redirect": 0,
             "downstream_target": "https://www.instagram.com/reel/DNLM-UAxQmU/?igsh=aG5qYzRqZG9lenQ3",
             "last_update": "2025-08-15 10:13:40"
+        },
+        {
+            "id": 4688,
+            "url": "https://youtu.be/jWWmKgsUR6Q",
+            "url_hash": "8b87ed9b34e5c1450951b8c5d45d8030f69372f80fe042c729e168227fff65da",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-30 20:47:15"
         },
         {
             "id": 2158,
@@ -30252,6 +30318,17 @@
             "last_update": "2026-11-05 13:52:41"
         },
         {
+            "id": 4687,
+            "url": "https://klipy.com/gifs/crying-emoji-dies-1",
+            "url_hash": "a4a669c4c7dffe5e370d687e0fd29e91a6cda7952938b1f3c21a2392403ccf77",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/crying-emoji-dies-1",
+            "last_update": "2026-12-30 20:26:02"
+        },
+        {
             "id": 4604,
             "url": "https://cdn.discordapp.com/attachments/1077231862025551903/1584190907702452255/lamo.mov?ex=6b292041&is=6b27cec1&hm=7abc74642efe57af7aaec8b404ff36ef8e147f0ca2019cfdc2c353a5ea7a3bc3&",
             "url_hash": "a4acb00ccf42239d5f44e8b4a234142dd5783b7d05668cbca317a0a776cb3ac1",
@@ -33794,6 +33871,17 @@
             "last_update": "2026-11-22 12:47:03"
         },
         {
+            "id": 4686,
+            "url": "https://tenor.com/view/suspicious-eyes-serious-im-watching-you-gif-13757636",
+            "url_hash": "b88dd92c11dcd313901c428094bc40172802b5cb6c0a86a4e14e001050249196",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-30 18:24:51"
+        },
+        {
             "id": 286,
             "url": "https://tenor.com/view/patrick-stupid-stupid-town-hey-buddy-spongebob-gif-6574682199670721484",
             "url_hash": "b8b4a795da3c56793c0ab119c58e1b9f8adaf84073f6e30ca25be812db0a726f",
@@ -36698,6 +36786,17 @@
             "last_update": "2025-10-28 15:43:52"
         },
         {
+            "id": 4684,
+            "url": "https://cdn.discordapp.com/attachments/962203629757026344/1471988003760111830/ezgif.com-animated-gif-maker1.gif",
+            "url_hash": "c7e646096945cba20919af92a16f218de95b3defe547590fde295edde2b4f370",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-30 18:24:20"
+        },
+        {
             "id": 361,
             "url": "https://www.youtube.com/shorts/qw-6a5mzUj4",
             "url_hash": "c7f412714f0d579086c3a0046c7fae89a3fa7becdd9b4c72572fc04cbecbbe99",
@@ -38192,6 +38291,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-03-29 15:01:08"
+        },
+        {
+            "id": 4682,
+            "url": "https://klipy.com/gifs/penguin-slap-12",
+            "url_hash": "cfa0e2e1ab35b3d29b1617c69ebafc94d055c2021b1f193c43b090b7dc33ee60",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "https://klipy.com/gifs/penguin-slap-12",
+            "last_update": "2026-12-30 18:18:08"
         },
         {
             "id": 1385,
@@ -42020,6 +42130,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-10 14:20:58"
+        },
+        {
+            "id": 4683,
+            "url": "https://tenor.com/view/hikikomari-terakomari-hurts-pain-gif-10057496808471983777",
+            "url_hash": "e3440de53426abc4fdf0377e854ef64c915bc71939e63382f3ed891318d65ebc",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-30 18:18:26"
         },
         {
             "id": 3292,

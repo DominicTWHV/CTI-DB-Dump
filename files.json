@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 1106,
+    "num_of_entries": 1108,
     "files": [
         {
             "sha256": "00211cc0421bfe4462c2da7331bb1d78e4c86bc19f7816b048e4964d08ed6cf8",
@@ -2506,6 +2506,13 @@
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "last_update": "2026-02-20 13:06:10"
+        },
+        {
+            "sha256": "5836eba99d66d15e156ca21996c342f1c117a67bd530050767e28f0113e65f13",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "last_update": "2026-12-30 18:25:33"
         },
         {
             "sha256": "5885259134c0656e66ebfa9f3150d0bc8b099430e37f5a89f345948d9272f47d",
@@ -6230,6 +6237,13 @@
             "scan_result": "[DATA REDACTED]",
             "categorization": "Harmless",
             "last_update": "2025-11-01 20:00:13"
+        },
+        {
+            "sha256": "cbf07f4357df260540fc90bb90a1c8181c40a0f7a2026c91195fa3dde54aef4a",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "last_update": "2026-12-30 18:19:06"
         },
         {
             "sha256": "cc2065b02785c015c652e96f5500acc6f964cd004bc757d08f4434dce7121294",

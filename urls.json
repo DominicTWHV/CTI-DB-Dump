@@ -1,5 +1,5 @@
 {
-    "num_of_entries": 4330,
+    "num_of_entries": 4334,
     "links": [
         {
             "id": 3653,
@@ -8978,6 +8978,17 @@
             "last_update": "2026-06-17 02:55:43"
         },
         {
+            "id": 4694,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1588324349801144341/27331.mp4?ex=6b3829d2&is=6b36d852&hm=2dc4e2085c7ad47520679af3b2251377ccc02cd9640de0db77a680f663f90ad5&",
+            "url_hash": "319662f000b9523b7aa72920c5702f0470a7f1d72ac127581b8b731cbe975e48",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-31 22:33:55"
+        },
+        {
             "id": 789,
             "url": "https://tenor.com/view/londontipton-yayme-yay-disney-gif-4868653",
             "url_hash": "31998994c931ca1e98f2e6d576d4378d41639b7b5412c847b65e657aad45fbdb",
@@ -9042,6 +9053,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2025-08-18 13:24:50"
+        },
+        {
+            "id": 4693,
+            "url": "https://www.aliexpress.us/item/3256812573684135.html",
+            "url_hash": "31df4b37ebac8d6927d5ef769597a6c77898e6ab90d728f981247713bf696111",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-31 21:35:12"
         },
         {
             "id": 857,
@@ -16324,6 +16346,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-09-12 15:47:34"
+        },
+        {
+            "id": 4692,
+            "url": "https://cdn.discordapp.com/attachments/985642925771849818/1582731522925002862/IMBxzeZyJRvbQ_webp_animated_original_aspect_ratio.webp",
+            "url_hash": "57fd714cb4746b248bf569ecfa172335b0627d8fb70242e83ff759ac13861aea",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-31 20:07:26"
         },
         {
             "id": 4072,
@@ -31889,6 +31922,17 @@
             "is_redirect": 0,
             "downstream_target": "N/A - Domain Whitelisted",
             "last_update": "2026-08-26 22:26:32"
+        },
+        {
+            "id": 4691,
+            "url": "https://cdn.discordapp.com/attachments/1074993070174638162/1588283974382526528/VID_20261231_171140_980.mp4?ex=6b380438&is=6b36b2b8&hm=9a73428535f5de579ac8bf5b0aeea3154d32251736eac0e1cabc73e895ac4a8e&",
+            "url_hash": "ad35b6f71f9da328a5b494c209f0807a3d829105c6a527832b5df73da661cec0",
+            "times_seen": 1,
+            "scan_result": "[DATA REDACTED]",
+            "categorization": "Harmless",
+            "is_redirect": 0,
+            "downstream_target": "N/A - Domain Whitelisted",
+            "last_update": "2026-12-31 19:53:29"
         },
         {
             "id": 1228,
